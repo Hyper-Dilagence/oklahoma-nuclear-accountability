@@ -1,0 +1,19 @@
+[
+ {"id":"oklahoma-record","kind":"index","label":"Oklahoma NLIC official records","url":"https://ee.ok.gov/nlic/record/","minutes":60,"topic":"Oklahoma campus","category":"Government documents"},
+ {"id":"oklahoma-mou","kind":"document","label":"Oklahoma–DOE signed MOU","url":"https://ee.ok.gov/nlic/documents/doe-oklahoma-mou-2026-07-27.pdf","minutes":1440,"topic":"Oklahoma campus","category":"Government documents"},
+ {"id":"oklahoma-proposal","kind":"document","label":"Oklahoma NLIC proposal","url":"https://ee.ok.gov/nlic/documents/oklahoma-nlic-rfi-response.pdf","minutes":1440,"topic":"Oklahoma campus","category":"Government documents"},
+ {"id":"news-oklahoma","kind":"rss","label":"News search (Google News RSS)","query":"\"nuclear lifecycle\" Oklahoma","minutes":30,"topic":"Oklahoma campus","category":"News leads"},
+ {"id":"news-altus","kind":"rss","label":"News search (Google News RSS)","query":"Altus Oklahoma nuclear energy campus","minutes":30,"topic":"Altus / local energy","category":"News leads"},
+ {"id":"news-projects","kind":"rss","label":"News search (Google News RSS)","query":"\"V.C. Summer\" OR \"Fansteel\" OR \"Deep Isolation\" nuclear","minutes":60,"topic":"Historical and corporate follow-up","category":"News leads"},
+ {"id":"sec-oklo","kind":"sec","label":"SEC EDGAR","query":"1849056","minutes":60,"topic":"Oklo","category":"Corporate filings"},
+ {"id":"sec-deep-isolation","kind":"sec","label":"SEC EDGAR","query":"1918080","minutes":60,"topic":"Deep Isolation","category":"Corporate filings"},
+ {"id":"sec-nuscale","kind":"sec","label":"SEC EDGAR","query":"1822966","minutes":60,"topic":"NuScale","category":"Corporate filings"},
+ {"id":"award-altus","kind":"awards","label":"USAspending","query":"CITY OF ALTUS","mode":"grants","minutes":360,"topic":"Altus / local energy","category":"Federal awards"},
+ {"id":"award-oklo","kind":"awards","label":"USAspending","query":"OKLO","mode":"contracts","minutes":360,"topic":"Oklo","category":"Federal awards"},
+ {"id":"award-deep","kind":"awards","label":"USAspending","query":"DEEP ISOLATION","mode":"grants","minutes":360,"topic":"Deep Isolation","category":"Federal awards"},
+ {"id":"register-campus","kind":"register","label":"Federal Register","query":"nuclear lifecycle innovation campus","minutes":1440,"topic":"Oklahoma campus","category":"Federal notices"},
+ {"id":"register-waste","kind":"register","label":"Federal Register","query":"spent nuclear fuel disposal","minutes":1440,"topic":"Waste and safety","category":"Federal notices"},
+ {"id":"grants-nuclear","kind":"grants","label":"Grants.gov","query":"nuclear fuel cycle","minutes":1440,"topic":"Funding opportunities","category":"Funding opportunities"},
+ {"id":"epa-fansteel","kind":"epa","label":"EPA ECHO","query":"FANSTEEL","minutes":1440,"topic":"Fansteel / environmental history","category":"Environmental records"},
+ {"id":"gleif-westinghouse","kind":"gleif","label":"GLEIF","query":"Westinghouse Electric Company LLC","minutes":10080,"topic":"Westinghouse","category":"Legal identities"}
+]

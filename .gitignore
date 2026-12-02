@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.tmp
+raw_updates/
+local_evidence/
+archive/
+.env
+.env.*
+*.sqlite
+*.sqlite3
+*.db
+*.zip
+*.pem
+*.key

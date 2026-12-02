@@ -1,0 +1,79 @@
+name: Refresh and publish public atlas
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Run all source checks now (respect provider limits)
+        type: boolean
+        default: false
+  schedule:
+    - cron: '17,47 * * * *'
+concurrency:
+  group: atlas-update-and-publish
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+      pages: read
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate package and test collector
+        run: |
+          python -m unittest test_update_feed test_public_data test_deploy test_launch
+          python deployment_check.py
+      - name: Collect public source leads
+        env:
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+          FORCE_CHECK: ${{ inputs.force || false }}
+        run: |
+          if [ "$FORCE_CHECK" = true ]; then
+            python update_feed.py --force
+          else
+            python update_feed.py
+          fi
+      - name: Verify feed before publication
+        run: python deployment_check.py --summary "$GITHUB_STEP_SUMMARY"
+      - name: Commit only public update metadata
+        run: |
+          git config user.name 'atlas-update[bot]'
+          git config user.email 'atlas-update[bot]@users.noreply.github.com'
+          git add -- update_state.json site/updates.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh public source metadata'
+            git push
+          fi
+      - name: Configure Pages
+        id: pages
+        uses: actions/configure-pages@v5
+      - name: Stage hosted metadata and public corrections link
+        env:
+          PAGES_BASE: ${{ steps.pages.outputs.base_url }}
+          REPOSITORY: ${{ github.repository }}
+          ISSUES_ENABLED: ${{ github.event.repository.has_issues }}
+        run: python launch_config.py --base-url "$PAGES_BASE" --repository "$REPOSITORY" --issues-enabled "${ISSUES_ENABLED:-false}" --output "$RUNNER_TEMP/public-atlas"
+      - name: Prepare public website only
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/public-atlas
+  deploy:
+    needs: collect
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish read-only website
+        id: deployment
+        uses: actions/deploy-pages@v4
