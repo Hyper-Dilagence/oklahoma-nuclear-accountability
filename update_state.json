@@ -8366,8 +8366,8 @@
   ],
   "sources": {
     "oklahoma-record": {
-      "last_attempt": "2026-12-06T08:59:04+00:00",
-      "last_success": "2026-12-06T08:59:04+00:00",
+      "last_attempt": "2026-12-06T17:58:52+00:00",
+      "last_success": "2026-12-06T17:58:52+00:00",
       "status": "OK",
       "count": 30,
       "new": 0,
@@ -8396,63 +8396,63 @@
       "error": ""
     },
     "news-oklahoma": {
-      "last_attempt": "2026-12-06T08:59:04+00:00",
-      "last_success": "2026-12-06T08:59:04+00:00",
+      "last_attempt": "2026-12-06T17:58:52+00:00",
+      "last_success": "2026-12-06T17:58:52+00:00",
       "status": "OK",
-      "count": 50,
-      "new": 2,
-      "changed": 1,
-      "snapshot_sha256": "adeb03d6f5b81dae80fc9f17627a0c8a849f84f1e354822a4ed69c5d406b8071",
+      "count": 48,
+      "new": 0,
+      "changed": 0,
+      "snapshot_sha256": "d8fdb2692ae81cd6b6ceede92498a6cb6ad14b417cceeff66d736e0860fd9908",
       "error": ""
     },
     "news-altus": {
-      "last_attempt": "2026-12-06T08:59:05+00:00",
-      "last_success": "2026-12-06T08:59:05+00:00",
+      "last_attempt": "2026-12-06T17:58:53+00:00",
+      "last_success": "2026-12-06T17:58:53+00:00",
       "status": "OK",
-      "count": 10,
+      "count": 11,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "5d2feaf4ff1ad86a77d72dbd95a99ead6203940e806f7464d2fb8b39c9c432fc",
+      "snapshot_sha256": "649be9bb145d752db878b267da58fcf7a72d9e429a2106938ac7c0c206cc3d7e",
       "error": ""
     },
     "news-projects": {
-      "last_attempt": "2026-12-06T08:59:05+00:00",
-      "last_success": "2026-12-06T08:59:05+00:00",
+      "last_attempt": "2026-12-06T17:58:53+00:00",
+      "last_success": "2026-12-06T17:58:53+00:00",
       "status": "OK",
-      "count": 21,
+      "count": 17,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "9e374d7659cf3da6a482b2c8cc679483a544ce8385405402327a673f70a8b73a",
+      "snapshot_sha256": "db3aaf6676d8226673d6040fb1c58197d38db1c1ee0e7313f8d8030427194fd6",
       "error": ""
     },
     "sec-oklo": {
-      "last_attempt": "2026-12-06T08:59:05+00:00",
+      "last_attempt": "2026-12-06T17:58:53+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-deep-isolation": {
-      "last_attempt": "2026-12-06T08:59:05+00:00",
+      "last_attempt": "2026-12-06T17:58:53+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-nuscale": {
-      "last_attempt": "2026-12-06T08:59:05+00:00",
+      "last_attempt": "2026-12-06T17:58:53+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "award-altus": {
-      "last_attempt": "2026-12-06T08:59:05+00:00",
-      "last_success": "2026-12-06T08:59:05+00:00",
+      "last_attempt": "2026-12-06T17:58:53+00:00",
+      "last_success": "2026-12-06T17:58:53+00:00",
       "status": "OK",
       "count": 2,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "c40f27832696cf93ba2596fa16125b1d036278746345a196b6a17a4a94059e82",
+      "snapshot_sha256": "b81818832df49c618390f497c26f7e8cfefd5a5bc1f082507146e829c49524d1",
       "error": ""
     },
     "award-oklo": {
-      "last_attempt": "2026-12-06T08:59:06+00:00",
-      "last_success": "2026-12-06T08:59:06+00:00",
+      "last_attempt": "2026-12-06T17:58:56+00:00",
+      "last_success": "2026-12-06T17:58:56+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
@@ -8461,13 +8461,13 @@
       "error": ""
     },
     "award-deep": {
-      "last_attempt": "2026-12-06T08:59:07+00:00",
-      "last_success": "2026-12-06T08:59:07+00:00",
+      "last_attempt": "2026-12-06T17:58:57+00:00",
+      "last_success": "2026-12-06T17:58:57+00:00",
       "status": "OK",
       "count": 1,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "f152def19dd3482b9be361c43868c341a3aedfbb72e629ee74eadb26caab3922",
+      "snapshot_sha256": "24ab27bb3ee730127cfd949601f4d51cb88751fc5018e69578b6713c5ce4bd9a",
       "error": ""
     },
     "register-campus": {
@@ -8521,5 +8521,5 @@
       "error": ""
     }
   },
-  "last_run": "2026-12-06T08:59:08+00:00"
+  "last_run": "2026-12-06T17:58:57+00:00"
 }
