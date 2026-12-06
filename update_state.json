@@ -3578,6 +3578,19 @@
         "publisher": "Oklo"
       },
       "last_changed": "2026-12-05T19:23:02+00:00"
+    },
+    "news-projects|CBMizgFBVV95cUxQa1YtSnNGQXlaUnp0RUgxY2VjdWM1Sm9sTm1iLXppSDVYOTQzaFc5RFJ6dXE3eUVGNW9UWEFNTWhDb1VDXzYtU0pTcF9qT0YtbTI0dXI0UHBwX1N1RlprVWdybEJybkRuY0FnVWxQTGJma0l0UXBhUkhXTjZBZFd2dFp2Y2VmMEJZTW50aUVwMTZORmhIcHdmRUhXcG16bUFKUFVMWTV0R1pFdGtvSXV6bEdscXVoSUF6TFllT3NDMlVFMWRGN0ZQejFCaHJkdw": {
+      "fingerprint": "ecd1b0fb0acb232bfd092e6a92c757817ae8126a19fb1eb5392ea555c772228f",
+      "record": {
+        "key": "CBMizgFBVV95cUxQa1YtSnNGQXlaUnp0RUgxY2VjdWM1Sm9sTm1iLXppSDVYOTQzaFc5RFJ6dXE3eUVGNW9UWEFNTWhDb1VDXzYtU0pTcF9qT0YtbTI0dXI0UHBwX1N1RlprVWdybEJybkRuY0FnVWxQTGJma0l0UXBhUkhXTjZBZFd2dFp2Y2VmMEJZTW50aUVwMTZORmhIcHdmRUhXcG16bUFKUFVMWTV0R1pFdGtvSXV6bEdscXVoSUF6TFllT3NDMlVFMWRGN0ZQejFCaHJkdw",
+        "title": "Form 4 Deep Isolation Nuclear: Steven Airhart (President-FES) For: 1 December - Investing.com India",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQa1YtSnNGQXlaUnp0RUgxY2VjdWM1Sm9sTm1iLXppSDVYOTQzaFc5RFJ6dXE3eUVGNW9UWEFNTWhDb1VDXzYtU0pTcF9qT0YtbTI0dXI0UHBwX1N1RlprVWdybEJybkRuY0FnVWxQTGJma0l0UXBhUkhXTjZBZFd2dFp2Y2VmMEJZTW50aUVwMTZORmhIcHdmRUhXcG16bUFKUFVMWTV0R1pFdGtvSXV6bEdscXVoSUF6TFllT3NDMlVFMWRGN0ZQejFCaHJkdw?oc=5",
+        "source_date": "2026-12-04",
+        "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+        "fields": {},
+        "publisher": "Investing.com India"
+      },
+      "last_changed": "2026-12-06T01:16:39+00:00"
     }
   },
   "events": [
@@ -8247,12 +8260,29 @@
       "detail": "News search result. Open the attributed publisher; report is not independently verified.",
       "fields": {},
       "publisher": "Oklo"
+    },
+    {
+      "id": "d05bc4349fdb8d0140b3e15c",
+      "source_id": "news-projects",
+      "source": "News search (Google News RSS)",
+      "category": "News leads",
+      "topic": "Historical and corporate follow-up",
+      "observed_at": "2026-12-06T01:16:39+00:00",
+      "change_type": "Newly observed record",
+      "review": "Unreviewed source lead",
+      "snapshot_sha256": "a0c0d07a22e056ca861b1f5ba60579803fdf1b597cf1a20afc25f820b636db73",
+      "title": "Form 4 Deep Isolation Nuclear: Steven Airhart (President-FES) For: 1 December - Investing.com India",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQa1YtSnNGQXlaUnp0RUgxY2VjdWM1Sm9sTm1iLXppSDVYOTQzaFc5RFJ6dXE3eUVGNW9UWEFNTWhDb1VDXzYtU0pTcF9qT0YtbTI0dXI0UHBwX1N1RlprVWdybEJybkRuY0FnVWxQTGJma0l0UXBhUkhXTjZBZFd2dFp2Y2VmMEJZTW50aUVwMTZORmhIcHdmRUhXcG16bUFKUFVMWTV0R1pFdGtvSXV6bEdscXVoSUF6TFllT3NDMlVFMWRGN0ZQejFCaHJkdw?oc=5",
+      "source_date": "2026-12-04",
+      "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+      "fields": {},
+      "publisher": "Investing.com India"
     }
   ],
   "sources": {
     "oklahoma-record": {
-      "last_attempt": "2026-12-05T19:23:00+00:00",
-      "last_success": "2026-12-05T19:23:00+00:00",
+      "last_attempt": "2026-12-06T01:16:38+00:00",
+      "last_success": "2026-12-06T01:16:38+00:00",
       "status": "OK",
       "count": 30,
       "new": 0,
@@ -8281,47 +8311,47 @@
       "error": ""
     },
     "news-oklahoma": {
-      "last_attempt": "2026-12-05T19:23:01+00:00",
-      "last_success": "2026-12-05T19:23:01+00:00",
+      "last_attempt": "2026-12-06T01:16:39+00:00",
+      "last_success": "2026-12-06T01:16:39+00:00",
       "status": "OK",
-      "count": 48,
-      "new": 2,
+      "count": 49,
+      "new": 0,
       "changed": 0,
-      "snapshot_sha256": "d68de56a2bcb1efb7c959ab2bce74e5940b60844891407c75d25dffd27684f1f",
+      "snapshot_sha256": "8f2aeeea230d4d798b4ed4366b195008e68dce9b88741c8670b3dc0f3425cd05",
       "error": ""
     },
     "news-altus": {
-      "last_attempt": "2026-12-05T19:23:01+00:00",
-      "last_success": "2026-12-05T19:23:01+00:00",
+      "last_attempt": "2026-12-06T01:16:39+00:00",
+      "last_success": "2026-12-06T01:16:39+00:00",
       "status": "OK",
-      "count": 13,
+      "count": 11,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "a12d5d6f5d0844bc85bbbc6c572d308831db37da2e97aed98d0ef62f42a0eb66",
+      "snapshot_sha256": "ab8802ccd33e051401c0c0312d30129a4a1dbc160a30be52373dac3fcb84bdb7",
       "error": ""
     },
     "news-projects": {
-      "last_attempt": "2026-12-05T19:23:02+00:00",
-      "last_success": "2026-12-05T19:23:02+00:00",
+      "last_attempt": "2026-12-06T01:16:39+00:00",
+      "last_success": "2026-12-06T01:16:39+00:00",
       "status": "OK",
-      "count": 21,
+      "count": 20,
       "new": 1,
       "changed": 0,
-      "snapshot_sha256": "a7ecf405ec192517e056bbcc60eb40a5cd3c2017ce042493d897cda1ca082e81",
+      "snapshot_sha256": "a0c0d07a22e056ca861b1f5ba60579803fdf1b597cf1a20afc25f820b636db73",
       "error": ""
     },
     "sec-oklo": {
-      "last_attempt": "2026-12-05T19:23:02+00:00",
+      "last_attempt": "2026-12-06T01:16:39+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-deep-isolation": {
-      "last_attempt": "2026-12-05T19:23:02+00:00",
+      "last_attempt": "2026-12-06T01:16:39+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-nuscale": {
-      "last_attempt": "2026-12-05T19:23:02+00:00",
+      "last_attempt": "2026-12-06T01:16:39+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
@@ -8406,5 +8436,5 @@
       "error": ""
     }
   },
-  "last_run": "2026-12-05T19:23:17+00:00"
+  "last_run": "2026-12-06T01:16:39+00:00"
 }
