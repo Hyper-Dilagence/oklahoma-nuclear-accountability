@@ -5242,6 +5242,19 @@
         "publisher": "GuruFocus"
       },
       "last_changed": "2026-12-18T15:50:52+00:00"
+    },
+    "news-oklahoma|CBMiigFBVV95cUxNV25MQ0xZdkZFZ2hxLVNPelBJZGwzVnhmdm5YX2Fic2VTYVRZQnFCQms5aUZoR0JWdW40WTdESjF6RFFobXNQQzNfeVNOV0RTNW52NDJVZTVXUlhlcS0xbXNmVEtKVHpkTDZJaEhQVWJURGJkZF9lM2J3VGo3ODRjMWVJNzFKNXRvY0E": {
+      "fingerprint": "eb881d29403a7e6878ccda57b764dab3657be0c2a1fc4a9ab2d8eae9ec69eaff",
+      "record": {
+        "key": "CBMiigFBVV95cUxNV25MQ0xZdkZFZ2hxLVNPelBJZGwzVnhmdm5YX2Fic2VTYVRZQnFCQms5aUZoR0JWdW40WTdESjF6RFFobXNQQzNfeVNOV0RTNW52NDJVZTVXUlhlcS0xbXNmVEtKVHpkTDZJaEhQVWJURGJkZF9lM2J3VGo3ODRjMWVJNzFKNXRvY0E",
+        "title": "Documents reveal more Oklahoma cities interested in nuclear campus, potential waste storage sites - KOCO",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV25MQ0xZdkZFZ2hxLVNPelBJZGwzVnhmdm5YX2Fic2VTYVRZQnFCQms5aUZoR0JWdW40WTdESjF6RFFobXNQQzNfeVNOV0RTNW52NDJVZTVXUlhlcS0xbXNmVEtKVHpkTDZJaEhQVWJURGJkZF9lM2J3VGo3ODRjMWVJNzFKNXRvY0E?oc=5",
+        "source_date": "2026-12-16",
+        "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+        "fields": {},
+        "publisher": "KOCO"
+      },
+      "last_changed": "2026-12-18T23:56:20+00:00"
     }
   },
   "events": [
@@ -12637,12 +12650,29 @@
         "detail": "News search result. Open the attributed publisher; report is not independently verified.",
         "publisher": "Bloomberg"
       }
+    },
+    {
+      "id": "8d6fe8b1d1cab13799deebf5",
+      "source_id": "news-oklahoma",
+      "source": "News search (Google News RSS)",
+      "category": "News leads",
+      "topic": "Oklahoma campus",
+      "observed_at": "2026-12-18T23:56:20+00:00",
+      "change_type": "Newly observed record",
+      "review": "Unreviewed source lead",
+      "snapshot_sha256": "5758a28d5fd087712b9bdf7d8351bbfa5e5fa9f6f4bd237ef627bb62c1be7c52",
+      "title": "Documents reveal more Oklahoma cities interested in nuclear campus, potential waste storage sites - KOCO",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV25MQ0xZdkZFZ2hxLVNPelBJZGwzVnhmdm5YX2Fic2VTYVRZQnFCQms5aUZoR0JWdW40WTdESjF6RFFobXNQQzNfeVNOV0RTNW52NDJVZTVXUlhlcS0xbXNmVEtKVHpkTDZJaEhQVWJURGJkZF9lM2J3VGo3ODRjMWVJNzFKNXRvY0E?oc=5",
+      "source_date": "2026-12-16",
+      "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+      "fields": {},
+      "publisher": "KOCO"
     }
   ],
   "sources": {
     "oklahoma-record": {
-      "last_attempt": "2026-12-18T20:36:57+00:00",
-      "last_success": "2026-12-18T20:36:57+00:00",
+      "last_attempt": "2026-12-18T23:56:20+00:00",
+      "last_success": "2026-12-18T23:56:20+00:00",
       "status": "OK",
       "count": 31,
       "new": 0,
@@ -12671,53 +12701,53 @@
       "error": ""
     },
     "news-oklahoma": {
-      "last_attempt": "2026-12-18T20:36:58+00:00",
-      "last_success": "2026-12-18T20:36:58+00:00",
+      "last_attempt": "2026-12-18T23:56:20+00:00",
+      "last_success": "2026-12-18T23:56:20+00:00",
       "status": "OK",
-      "count": 46,
-      "new": 0,
+      "count": 47,
+      "new": 1,
       "changed": 0,
-      "snapshot_sha256": "3f911e30e38910d698b585a2eb66272c042c132e87dadbcc8e16f545c97d7185",
+      "snapshot_sha256": "5758a28d5fd087712b9bdf7d8351bbfa5e5fa9f6f4bd237ef627bb62c1be7c52",
       "error": ""
     },
     "news-altus": {
-      "last_attempt": "2026-12-18T20:36:58+00:00",
-      "last_success": "2026-12-18T20:36:58+00:00",
+      "last_attempt": "2026-12-18T23:56:20+00:00",
+      "last_success": "2026-12-18T23:56:20+00:00",
       "status": "OK",
-      "count": 9,
+      "count": 8,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "1b8a818bce1c0e6ac9a29bcffa7ef010aeac3b60726268ead979111d8d991438",
+      "snapshot_sha256": "fbcc3e570f79b782802dafdc920ec380d4bf6c25cac9c1e856b341a7fffc06ed",
       "error": ""
     },
     "news-projects": {
-      "last_attempt": "2026-12-18T20:36:59+00:00",
-      "last_success": "2026-12-18T20:36:59+00:00",
+      "last_attempt": "2026-12-18T23:56:21+00:00",
+      "last_success": "2026-12-18T23:56:21+00:00",
       "status": "OK",
-      "count": 41,
+      "count": 42,
       "new": 0,
-      "changed": 1,
-      "snapshot_sha256": "0ac36d5271b9f9657ac9b6101a6bf01aae94d079691beb2cfaeedfc891a9f975",
+      "changed": 0,
+      "snapshot_sha256": "79e37e9df1badc6815a74b0e70e597a13eb578eac13a7451e9c5d27909a4a0dd",
       "error": ""
     },
     "sec-oklo": {
-      "last_attempt": "2026-12-18T20:36:59+00:00",
+      "last_attempt": "2026-12-18T23:56:21+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-deep-isolation": {
-      "last_attempt": "2026-12-18T20:36:59+00:00",
+      "last_attempt": "2026-12-18T23:56:21+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-nuscale": {
-      "last_attempt": "2026-12-18T20:36:59+00:00",
+      "last_attempt": "2026-12-18T23:56:21+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "award-altus": {
-      "last_attempt": "2026-12-18T15:50:53+00:00",
-      "last_success": "2026-12-18T15:50:53+00:00",
+      "last_attempt": "2026-12-18T23:56:21+00:00",
+      "last_success": "2026-12-18T23:56:21+00:00",
       "status": "OK",
       "count": 2,
       "new": 0,
@@ -12726,8 +12756,8 @@
       "error": ""
     },
     "award-oklo": {
-      "last_attempt": "2026-12-18T15:50:54+00:00",
-      "last_success": "2026-12-18T15:50:54+00:00",
+      "last_attempt": "2026-12-18T23:56:22+00:00",
+      "last_success": "2026-12-18T23:56:22+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
@@ -12736,8 +12766,8 @@
       "error": ""
     },
     "award-deep": {
-      "last_attempt": "2026-12-18T15:50:55+00:00",
-      "last_success": "2026-12-18T15:50:55+00:00",
+      "last_attempt": "2026-12-18T23:56:23+00:00",
+      "last_success": "2026-12-18T23:56:23+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
@@ -12796,5 +12826,5 @@
       "error": ""
     }
   },
-  "last_run": "2026-12-18T20:36:59+00:00"
+  "last_run": "2026-12-18T23:56:24+00:00"
 }
