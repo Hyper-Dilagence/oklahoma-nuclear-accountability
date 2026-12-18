@@ -5216,6 +5216,32 @@
         "publisher": "South Carolina Emergency Management"
       },
       "last_changed": "2026-12-18T08:54:55+00:00"
+    },
+    "news-projects|CBMimwFBVV95cUxQZDRJMl9YbkVLd3ZnT2NqdC1lYldFRXNRLUhwblZ2Njh1UzF5RjRYbGIxVEplTXhabnlLTWI4UnltRzM0X09yaTJHT2xQT0d4c2ZmaWoyRFAwM1F3R2hOelg5Z2tkcmdNb1ZHOUlMalZScnAzT0hPZ3hMbVA0cFk4bklOcnN0eTFhc19NNnVWaVpud05KNWJXbl9fYw": {
+      "fingerprint": "f807576c6c9a56b296120646f2df1f771fe6c062730e5f320c2fcd270bb445e4",
+      "record": {
+        "key": "CBMimwFBVV95cUxQZDRJMl9YbkVLd3ZnT2NqdC1lYldFRXNRLUhwblZ2Njh1UzF5RjRYbGIxVEplTXhabnlLTWI4UnltRzM0X09yaTJHT2xQT0d4c2ZmaWoyRFAwM1F3R2hOelg5Z2tkcmdNb1ZHOUlMalZScnAzT0hPZ3hMbVA0cFk4bklOcnN0eTFhc19NNnVWaVpud05KNWJXbl9fYw",
+        "title": "Nuclear Waste Innovator Deep Isolation Featured with Oklo on Bloomberg TV - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZDRJMl9YbkVLd3ZnT2NqdC1lYldFRXNRLUhwblZ2Njh1UzF5RjRYbGIxVEplTXhabnlLTWI4UnltRzM0X09yaTJHT2xQT0d4c2ZmaWoyRFAwM1F3R2hOelg5Z2tkcmdNb1ZHOUlMalZScnAzT0hPZ3hMbVA0cFk4bklOcnN0eTFhc19NNnVWaVpud05KNWJXbl9fYw?oc=5",
+        "source_date": "2026-12-14",
+        "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+        "fields": {},
+        "publisher": "Yahoo Finance"
+      },
+      "last_changed": "2026-12-18T15:50:52+00:00"
+    },
+    "news-projects|CBMiZ0FVX3lxTE10R2xxQ1dXX05CTGxwd0N2UU9LZGdkdVE1OVhybE9qZUtma2ttdFhxeGJLbi1tbkJLcUcyaEZ4MTJqdTgydjlLandURHprUmk1Y2JGaFNrM0VFSlpvcnU0Rm9vUzNuQVU": {
+      "fingerprint": "d4213e2308acc94227118399d8465282d477e600d3248d09de7e7611931da543",
+      "record": {
+        "key": "CBMiZ0FVX3lxTE10R2xxQ1dXX05CTGxwd0N2UU9LZGdkdVE1OVhybE9qZUtma2ttdFhxeGJLbi1tbkJLcUcyaEZ4MTJqdTgydjlLandURHprUmk1Y2JGaFNrM0VFSlpvcnU0Rm9vUzNuQVU",
+        "title": "Sophie Mccallum Net Worth (2026): Deep Isolation Nuclear officer: Chief of Staff - GuruFocus",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10R2xxQ1dXX05CTGxwd0N2UU9LZGdkdVE1OVhybE9qZUtma2ttdFhxeGJLbi1tbkJLcUcyaEZ4MTJqdTgydjlLandURHprUmk1Y2JGaFNrM0VFSlpvcnU0Rm9vUzNuQVU?oc=5",
+        "source_date": "2026-12-18",
+        "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+        "fields": {},
+        "publisher": "GuruFocus"
+      },
+      "last_changed": "2026-12-18T15:50:52+00:00"
     }
   },
   "events": [
@@ -12552,12 +12578,46 @@
       "detail": "News search result. Open the attributed publisher; report is not independently verified.",
       "fields": {},
       "publisher": "South Carolina Emergency Management"
+    },
+    {
+      "id": "3f6cef86c03d6302d7076273",
+      "source_id": "news-projects",
+      "source": "News search (Google News RSS)",
+      "category": "News leads",
+      "topic": "Historical and corporate follow-up",
+      "observed_at": "2026-12-18T15:50:52+00:00",
+      "change_type": "Newly observed record",
+      "review": "Unreviewed source lead",
+      "snapshot_sha256": "76e2e5f9fac3624193a2322de07548ecf85e53cc625b4b86a3fe131534ae92c4",
+      "title": "Nuclear Waste Innovator Deep Isolation Featured with Oklo on Bloomberg TV - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZDRJMl9YbkVLd3ZnT2NqdC1lYldFRXNRLUhwblZ2Njh1UzF5RjRYbGIxVEplTXhabnlLTWI4UnltRzM0X09yaTJHT2xQT0d4c2ZmaWoyRFAwM1F3R2hOelg5Z2tkcmdNb1ZHOUlMalZScnAzT0hPZ3hMbVA0cFk4bklOcnN0eTFhc19NNnVWaVpud05KNWJXbl9fYw?oc=5",
+      "source_date": "2026-12-14",
+      "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+      "fields": {},
+      "publisher": "Yahoo Finance"
+    },
+    {
+      "id": "7447fb5f10690fa7b6ac2703",
+      "source_id": "news-projects",
+      "source": "News search (Google News RSS)",
+      "category": "News leads",
+      "topic": "Historical and corporate follow-up",
+      "observed_at": "2026-12-18T15:50:52+00:00",
+      "change_type": "Newly observed record",
+      "review": "Unreviewed source lead",
+      "snapshot_sha256": "76e2e5f9fac3624193a2322de07548ecf85e53cc625b4b86a3fe131534ae92c4",
+      "title": "Sophie Mccallum Net Worth (2026): Deep Isolation Nuclear officer: Chief of Staff - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10R2xxQ1dXX05CTGxwd0N2UU9LZGdkdVE1OVhybE9qZUtma2ttdFhxeGJLbi1tbkJLcUcyaEZ4MTJqdTgydjlLandURHprUmk1Y2JGaFNrM0VFSlpvcnU0Rm9vUzNuQVU?oc=5",
+      "source_date": "2026-12-18",
+      "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+      "fields": {},
+      "publisher": "GuruFocus"
     }
   ],
   "sources": {
     "oklahoma-record": {
-      "last_attempt": "2026-12-18T08:54:54+00:00",
-      "last_success": "2026-12-18T08:54:54+00:00",
+      "last_attempt": "2026-12-18T15:50:50+00:00",
+      "last_success": "2026-12-18T15:50:50+00:00",
       "status": "OK",
       "count": 31,
       "new": 0,
@@ -12566,8 +12626,8 @@
       "error": ""
     },
     "oklahoma-mou": {
-      "last_attempt": "2026-12-17T15:25:16+00:00",
-      "last_success": "2026-12-17T15:25:16+00:00",
+      "last_attempt": "2026-12-18T15:50:51+00:00",
+      "last_success": "2026-12-18T15:50:51+00:00",
       "status": "OK",
       "count": 1,
       "new": 0,
@@ -12576,8 +12636,8 @@
       "error": ""
     },
     "oklahoma-proposal": {
-      "last_attempt": "2026-12-17T15:25:16+00:00",
-      "last_success": "2026-12-17T15:25:16+00:00",
+      "last_attempt": "2026-12-18T15:50:51+00:00",
+      "last_success": "2026-12-18T15:50:51+00:00",
       "status": "OK",
       "count": 1,
       "new": 0,
@@ -12586,53 +12646,53 @@
       "error": ""
     },
     "news-oklahoma": {
-      "last_attempt": "2026-12-18T08:54:54+00:00",
-      "last_success": "2026-12-18T08:54:54+00:00",
+      "last_attempt": "2026-12-18T15:50:52+00:00",
+      "last_success": "2026-12-18T15:50:52+00:00",
       "status": "OK",
-      "count": 46,
-      "new": 1,
+      "count": 45,
+      "new": 0,
       "changed": 0,
-      "snapshot_sha256": "e98d26c879ef94bd666bf129fdc48a6ae0e72f19aeacb6403b5acc6657f21050",
+      "snapshot_sha256": "a14537a8ee228d74291d09478c324d1fd99b0f47c649eb9be113bc490c048167",
       "error": ""
     },
     "news-altus": {
-      "last_attempt": "2026-12-18T08:54:55+00:00",
-      "last_success": "2026-12-18T08:54:55+00:00",
+      "last_attempt": "2026-12-18T15:50:52+00:00",
+      "last_success": "2026-12-18T15:50:52+00:00",
       "status": "OK",
       "count": 9,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "68bbe8271dbebfb497d2faae8034af7a6310ce4f5a65ad90d807108a07c4a189",
+      "snapshot_sha256": "413d7f340c3dd93956b51c3a24790ccd5113ad4782a9da87ccb336b1d815fb43",
       "error": ""
     },
     "news-projects": {
-      "last_attempt": "2026-12-18T08:54:55+00:00",
-      "last_success": "2026-12-18T08:54:55+00:00",
+      "last_attempt": "2026-12-18T15:50:52+00:00",
+      "last_success": "2026-12-18T15:50:52+00:00",
       "status": "OK",
-      "count": 48,
-      "new": 1,
+      "count": 43,
+      "new": 2,
       "changed": 0,
-      "snapshot_sha256": "eb0462ac6ef0b43f4303c4f9b3e9c513330d9d4e7fd6bc06c35af5565bfe77f2",
+      "snapshot_sha256": "76e2e5f9fac3624193a2322de07548ecf85e53cc625b4b86a3fe131534ae92c4",
       "error": ""
     },
     "sec-oklo": {
-      "last_attempt": "2026-12-18T08:54:55+00:00",
+      "last_attempt": "2026-12-18T15:50:53+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-deep-isolation": {
-      "last_attempt": "2026-12-18T08:54:55+00:00",
+      "last_attempt": "2026-12-18T15:50:53+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-nuscale": {
-      "last_attempt": "2026-12-18T08:54:55+00:00",
+      "last_attempt": "2026-12-18T15:50:53+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "award-altus": {
-      "last_attempt": "2026-12-18T08:54:55+00:00",
-      "last_success": "2026-12-18T08:54:55+00:00",
+      "last_attempt": "2026-12-18T15:50:53+00:00",
+      "last_success": "2026-12-18T15:50:53+00:00",
       "status": "OK",
       "count": 2,
       "new": 0,
@@ -12641,8 +12701,8 @@
       "error": ""
     },
     "award-oklo": {
-      "last_attempt": "2026-12-18T08:54:56+00:00",
-      "last_success": "2026-12-18T08:54:56+00:00",
+      "last_attempt": "2026-12-18T15:50:54+00:00",
+      "last_success": "2026-12-18T15:50:54+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
@@ -12651,8 +12711,8 @@
       "error": ""
     },
     "award-deep": {
-      "last_attempt": "2026-12-18T08:54:57+00:00",
-      "last_success": "2026-12-18T08:54:57+00:00",
+      "last_attempt": "2026-12-18T15:50:55+00:00",
+      "last_success": "2026-12-18T15:50:55+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
@@ -12661,8 +12721,8 @@
       "error": ""
     },
     "register-campus": {
-      "last_attempt": "2026-12-17T15:25:28+00:00",
-      "last_success": "2026-12-17T15:25:28+00:00",
+      "last_attempt": "2026-12-18T15:50:56+00:00",
+      "last_success": "2026-12-18T15:50:56+00:00",
       "status": "OK",
       "count": 25,
       "new": 0,
@@ -12671,8 +12731,8 @@
       "error": ""
     },
     "register-waste": {
-      "last_attempt": "2026-12-17T15:25:29+00:00",
-      "last_success": "2026-12-17T15:25:29+00:00",
+      "last_attempt": "2026-12-18T15:50:57+00:00",
+      "last_success": "2026-12-18T15:50:57+00:00",
       "status": "OK",
       "count": 25,
       "new": 0,
@@ -12681,18 +12741,18 @@
       "error": ""
     },
     "grants-nuclear": {
-      "last_attempt": "2026-12-17T15:25:29+00:00",
-      "last_success": "2026-12-17T15:25:29+00:00",
+      "last_attempt": "2026-12-18T15:50:57+00:00",
+      "last_success": "2026-12-18T15:50:57+00:00",
       "status": "OK",
       "count": 25,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "885318c772fcdea87eeaee2621c66cbec9152ae30bb46fdad677389992bd05b6",
+      "snapshot_sha256": "78276f28be403334f3c75464a0ebc116187ca51e6cebeca146b7ce3b4595be50",
       "error": ""
     },
     "epa-fansteel": {
-      "last_attempt": "2026-12-17T15:25:31+00:00",
-      "last_success": "2026-12-17T15:25:31+00:00",
+      "last_attempt": "2026-12-18T15:50:58+00:00",
+      "last_success": "2026-12-18T15:50:58+00:00",
       "status": "OK",
       "count": 9,
       "new": 0,
@@ -12711,5 +12771,5 @@
       "error": ""
     }
   },
-  "last_run": "2026-12-18T08:54:58+00:00"
+  "last_run": "2026-12-18T15:51:08+00:00"
 }
