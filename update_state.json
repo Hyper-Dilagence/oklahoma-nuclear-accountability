@@ -5190,6 +5190,32 @@
         "publisher": "StreetInsider"
       },
       "last_changed": "2026-12-17T23:41:25+00:00"
+    },
+    "news-oklahoma|CBMi3AFBVV95cUxOVVpQSmZXSE9qRTdSYnd0VENIRmxhT0lLZmhmcTA4SFhyUnJDZWNpTm5RLTdXc2xUZFdUZFVqMC1jVWVNOG1hdnVyLS1nQ2Jtenl5SFZxSjJBYkNMM0pUaEZyQkQ0eHJKYU9BWllFUm5GOVYtYjg0TXF6bGZ6TnNOSFZhWDlKSHQxY2VpYTg2VW9xX0hyaUh2Z3VUdlUtRkdUWFRHRndXWGNmNmJyNDd2UHVheUg1TFdTOFM4RVZjU0IzRWxEQ1I0azJTeWE3eUd2b1ZrSmlrZzN1Ykps": {
+      "fingerprint": "dee2e5191e6635463eda00d9cc04d57ffffc0e4830450fb3c39aa2ae8e65b35b",
+      "record": {
+        "key": "CBMi3AFBVV95cUxOVVpQSmZXSE9qRTdSYnd0VENIRmxhT0lLZmhmcTA4SFhyUnJDZWNpTm5RLTdXc2xUZFdUZFVqMC1jVWVNOG1hdnVyLS1nQ2Jtenl5SFZxSjJBYkNMM0pUaEZyQkQ0eHJKYU9BWllFUm5GOVYtYjg0TXF6bGZ6TnNOSFZhWDlKSHQxY2VpYTg2VW9xX0hyaUh2Z3VUdlUtRkdUWFRHRndXWGNmNmJyNDd2UHVheUg1TFdTOFM4RVZjU0IzRWxEQ1I0azJTeWE3eUd2b1ZrSmlrZzN1Ykps",
+        "title": "Senator James Lankford Discusses Oklahoma Nuclear Campus, Farm Bill Push, and Permitting Reform - Oklahoma Farm Report",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVVpQSmZXSE9qRTdSYnd0VENIRmxhT0lLZmhmcTA4SFhyUnJDZWNpTm5RLTdXc2xUZFdUZFVqMC1jVWVNOG1hdnVyLS1nQ2Jtenl5SFZxSjJBYkNMM0pUaEZyQkQ0eHJKYU9BWllFUm5GOVYtYjg0TXF6bGZ6TnNOSFZhWDlKSHQxY2VpYTg2VW9xX0hyaUh2Z3VUdlUtRkdUWFRHRndXWGNmNmJyNDd2UHVheUg1TFdTOFM4RVZjU0IzRWxEQ1I0azJTeWE3eUd2b1ZrSmlrZzN1Ykps?oc=5",
+        "source_date": "2026-12-18",
+        "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+        "fields": {},
+        "publisher": "Oklahoma Farm Report"
+      },
+      "last_changed": "2026-12-18T08:54:54+00:00"
+    },
+    "news-projects|CBMid0FVX3lxTE5KOXFhMHhpX2VVWFNZY0xNSGhKY2I4Z1hrcTNLWmVud1dkTy00MGFwM3lmNWh3MTRfNktUaXF1a2F4WklMTHg2RVJ5bDFPdzFqX1R4cnJVelNvWTB1aTM2bGoxc0EwZGxseXF2QThrLVQ0eVo2M1RJ": {
+      "fingerprint": "2c02eff73fd9088a9dc064389990afec32c9cd286afedb9151335a6ace48ba93",
+      "record": {
+        "key": "CBMid0FVX3lxTE5KOXFhMHhpX2VVWFNZY0xNSGhKY2I4Z1hrcTNLWmVud1dkTy00MGFwM3lmNWh3MTRfNktUaXF1a2F4WklMTHg2RVJ5bDFPdzFqX1R4cnJVelNvWTB1aTM2bGoxc0EwZGxseXF2QThrLVQ0eVo2M1RJ",
+        "title": "Nuclear Facilities - South Carolina Emergency Management",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KOXFhMHhpX2VVWFNZY0xNSGhKY2I4Z1hrcTNLWmVud1dkTy00MGFwM3lmNWh3MTRfNktUaXF1a2F4WklMTHg2RVJ5bDFPdzFqX1R4cnJVelNvWTB1aTM2bGoxc0EwZGxseXF2QThrLVQ0eVo2M1RJ?oc=5",
+        "source_date": "2026-12-15",
+        "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+        "fields": {},
+        "publisher": "South Carolina Emergency Management"
+      },
+      "last_changed": "2026-12-18T08:54:55+00:00"
     }
   },
   "events": [
@@ -12492,12 +12518,46 @@
       "detail": "News search result. Open the attributed publisher; report is not independently verified.",
       "fields": {},
       "publisher": "StreetInsider"
+    },
+    {
+      "id": "394cc4fbe13380a72f0cf219",
+      "source_id": "news-oklahoma",
+      "source": "News search (Google News RSS)",
+      "category": "News leads",
+      "topic": "Oklahoma campus",
+      "observed_at": "2026-12-18T08:54:54+00:00",
+      "change_type": "Newly observed record",
+      "review": "Unreviewed source lead",
+      "snapshot_sha256": "e98d26c879ef94bd666bf129fdc48a6ae0e72f19aeacb6403b5acc6657f21050",
+      "title": "Senator James Lankford Discusses Oklahoma Nuclear Campus, Farm Bill Push, and Permitting Reform - Oklahoma Farm Report",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVVpQSmZXSE9qRTdSYnd0VENIRmxhT0lLZmhmcTA4SFhyUnJDZWNpTm5RLTdXc2xUZFdUZFVqMC1jVWVNOG1hdnVyLS1nQ2Jtenl5SFZxSjJBYkNMM0pUaEZyQkQ0eHJKYU9BWllFUm5GOVYtYjg0TXF6bGZ6TnNOSFZhWDlKSHQxY2VpYTg2VW9xX0hyaUh2Z3VUdlUtRkdUWFRHRndXWGNmNmJyNDd2UHVheUg1TFdTOFM4RVZjU0IzRWxEQ1I0azJTeWE3eUd2b1ZrSmlrZzN1Ykps?oc=5",
+      "source_date": "2026-12-18",
+      "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+      "fields": {},
+      "publisher": "Oklahoma Farm Report"
+    },
+    {
+      "id": "cf0e6a54d3410b3ac589fa8d",
+      "source_id": "news-projects",
+      "source": "News search (Google News RSS)",
+      "category": "News leads",
+      "topic": "Historical and corporate follow-up",
+      "observed_at": "2026-12-18T08:54:55+00:00",
+      "change_type": "Newly observed record",
+      "review": "Unreviewed source lead",
+      "snapshot_sha256": "eb0462ac6ef0b43f4303c4f9b3e9c513330d9d4e7fd6bc06c35af5565bfe77f2",
+      "title": "Nuclear Facilities - South Carolina Emergency Management",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KOXFhMHhpX2VVWFNZY0xNSGhKY2I4Z1hrcTNLWmVud1dkTy00MGFwM3lmNWh3MTRfNktUaXF1a2F4WklMTHg2RVJ5bDFPdzFqX1R4cnJVelNvWTB1aTM2bGoxc0EwZGxseXF2QThrLVQ0eVo2M1RJ?oc=5",
+      "source_date": "2026-12-15",
+      "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+      "fields": {},
+      "publisher": "South Carolina Emergency Management"
     }
   ],
   "sources": {
     "oklahoma-record": {
-      "last_attempt": "2026-12-18T02:47:12+00:00",
-      "last_success": "2026-12-18T02:47:12+00:00",
+      "last_attempt": "2026-12-18T08:54:54+00:00",
+      "last_success": "2026-12-18T08:54:54+00:00",
       "status": "OK",
       "count": 31,
       "new": 0,
@@ -12526,78 +12586,78 @@
       "error": ""
     },
     "news-oklahoma": {
-      "last_attempt": "2026-12-18T02:47:13+00:00",
-      "last_success": "2026-12-18T02:47:13+00:00",
+      "last_attempt": "2026-12-18T08:54:54+00:00",
+      "last_success": "2026-12-18T08:54:54+00:00",
       "status": "OK",
-      "count": 45,
-      "new": 0,
+      "count": 46,
+      "new": 1,
       "changed": 0,
-      "snapshot_sha256": "6aa52e7f8943f8fd51e51267503cb8151801027f551b3af2ff5ca9b3a5e0d921",
+      "snapshot_sha256": "e98d26c879ef94bd666bf129fdc48a6ae0e72f19aeacb6403b5acc6657f21050",
       "error": ""
     },
     "news-altus": {
-      "last_attempt": "2026-12-18T02:47:13+00:00",
-      "last_success": "2026-12-18T02:47:13+00:00",
+      "last_attempt": "2026-12-18T08:54:55+00:00",
+      "last_success": "2026-12-18T08:54:55+00:00",
       "status": "OK",
       "count": 9,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "5259a72ab1c9ec4c3a1a5238348ad42516d55ab40487f098e5bd32b02df58fc9",
+      "snapshot_sha256": "68bbe8271dbebfb497d2faae8034af7a6310ce4f5a65ad90d807108a07c4a189",
       "error": ""
     },
     "news-projects": {
-      "last_attempt": "2026-12-18T02:47:13+00:00",
-      "last_success": "2026-12-18T02:47:13+00:00",
+      "last_attempt": "2026-12-18T08:54:55+00:00",
+      "last_success": "2026-12-18T08:54:55+00:00",
       "status": "OK",
-      "count": 49,
-      "new": 0,
+      "count": 48,
+      "new": 1,
       "changed": 0,
-      "snapshot_sha256": "e455625ff4ea007e077d3230a56ecac3cb3032011f00a5775dca4941548ecad4",
+      "snapshot_sha256": "eb0462ac6ef0b43f4303c4f9b3e9c513330d9d4e7fd6bc06c35af5565bfe77f2",
       "error": ""
     },
     "sec-oklo": {
-      "last_attempt": "2026-12-18T02:47:14+00:00",
+      "last_attempt": "2026-12-18T08:54:55+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-deep-isolation": {
-      "last_attempt": "2026-12-18T02:47:14+00:00",
+      "last_attempt": "2026-12-18T08:54:55+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-nuscale": {
-      "last_attempt": "2026-12-18T02:47:14+00:00",
+      "last_attempt": "2026-12-18T08:54:55+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "award-altus": {
-      "last_attempt": "2026-12-17T23:41:25+00:00",
-      "last_success": "2026-12-17T23:41:25+00:00",
+      "last_attempt": "2026-12-18T08:54:55+00:00",
+      "last_success": "2026-12-18T08:54:55+00:00",
       "status": "OK",
       "count": 2,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "478864d472815bbb57be32458b6880c58d2e540c015084581a7291eaf8a5081f",
+      "snapshot_sha256": "306b5ff5a05eef1cef24d8e7787240cf0230cf76156166e19d0150da440c678c",
       "error": ""
     },
     "award-oklo": {
-      "last_attempt": "2026-12-17T23:41:26+00:00",
-      "last_success": "2026-12-17T23:41:26+00:00",
+      "last_attempt": "2026-12-18T08:54:56+00:00",
+      "last_success": "2026-12-18T08:54:56+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "d00743514632458cdd45756657a31488295b2860ee1c4167d7d1a759256b6bad",
+      "snapshot_sha256": "54b5081da62fcdcb867c4e3be1613b86dc03ff97cbc109d7d6465c7584a0baac",
       "error": ""
     },
     "award-deep": {
-      "last_attempt": "2026-12-17T23:41:27+00:00",
-      "last_success": "2026-12-17T23:41:27+00:00",
+      "last_attempt": "2026-12-18T08:54:57+00:00",
+      "last_success": "2026-12-18T08:54:57+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "287e308fab16d602bd65eb999606a359e5c3f48845175f845660d90893f9285c",
+      "snapshot_sha256": "5dab25e680c0c0c038afbf0d8d7a52c3549cb61a853c662f2e07b26d90c45e71",
       "error": ""
     },
     "register-campus": {
@@ -12651,5 +12711,5 @@
       "error": ""
     }
   },
-  "last_run": "2026-12-18T02:47:14+00:00"
+  "last_run": "2026-12-18T08:54:58+00:00"
 }
