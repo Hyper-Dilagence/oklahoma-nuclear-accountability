@@ -13294,8 +13294,8 @@
   ],
   "sources": {
     "oklahoma-record": {
-      "last_attempt": "2026-12-22T16:56:53+00:00",
-      "last_success": "2026-12-22T16:56:53+00:00",
+      "last_attempt": "2026-12-22T22:09:06+00:00",
+      "last_success": "2026-12-22T22:09:06+00:00",
       "status": "OK",
       "count": 31,
       "new": 0,
@@ -13304,8 +13304,8 @@
       "error": ""
     },
     "oklahoma-mou": {
-      "last_attempt": "2026-12-21T19:34:22+00:00",
-      "last_success": "2026-12-21T19:34:22+00:00",
+      "last_attempt": "2026-12-22T22:09:06+00:00",
+      "last_success": "2026-12-22T22:09:06+00:00",
       "status": "OK",
       "count": 1,
       "new": 0,
@@ -13314,8 +13314,8 @@
       "error": ""
     },
     "oklahoma-proposal": {
-      "last_attempt": "2026-12-21T19:34:22+00:00",
-      "last_success": "2026-12-21T19:34:22+00:00",
+      "last_attempt": "2026-12-22T22:09:07+00:00",
+      "last_success": "2026-12-22T22:09:07+00:00",
       "status": "OK",
       "count": 1,
       "new": 0,
@@ -13324,47 +13324,47 @@
       "error": ""
     },
     "news-oklahoma": {
-      "last_attempt": "2026-12-22T16:56:53+00:00",
-      "last_success": "2026-12-22T16:56:53+00:00",
+      "last_attempt": "2026-12-22T22:09:07+00:00",
+      "last_success": "2026-12-22T22:09:07+00:00",
       "status": "OK",
-      "count": 52,
+      "count": 50,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "99a61f6d473deee5b7a136eb321208ae7fe868a02abf3d5f32493c23adeceabf",
+      "snapshot_sha256": "3022cf2d1956fa92cc3061dd33e20dc630f3cd7c16f432bf9960a8b177fb1064",
       "error": ""
     },
     "news-altus": {
-      "last_attempt": "2026-12-22T16:56:54+00:00",
-      "last_success": "2026-12-22T16:56:54+00:00",
+      "last_attempt": "2026-12-22T22:09:07+00:00",
+      "last_success": "2026-12-22T22:09:07+00:00",
       "status": "OK",
       "count": 9,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "841d29d24d905ae5ef1726843f93d758e17ffc062c40cd046a8acc1e94305fd2",
+      "snapshot_sha256": "d58435b9b32f155a7b1cf678946a8ebb10e843a212aa0ad34dbba7e9261ef14c",
       "error": ""
     },
     "news-projects": {
-      "last_attempt": "2026-12-22T16:56:54+00:00",
-      "last_success": "2026-12-22T16:56:54+00:00",
+      "last_attempt": "2026-12-22T22:09:08+00:00",
+      "last_success": "2026-12-22T22:09:08+00:00",
       "status": "OK",
       "count": 26,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "232e9a4a9e39ed7cf107c5a2375a827855b3c44c7f0cd7fed6e36d993dae5e29",
+      "snapshot_sha256": "1f50d67ab19365b83e6852935e0daea5b169d0951d693f52ab68d05e056b0ec4",
       "error": ""
     },
     "sec-oklo": {
-      "last_attempt": "2026-12-22T16:56:54+00:00",
+      "last_attempt": "2026-12-22T22:09:08+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-deep-isolation": {
-      "last_attempt": "2026-12-22T16:56:54+00:00",
+      "last_attempt": "2026-12-22T22:09:08+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-nuscale": {
-      "last_attempt": "2026-12-22T16:56:54+00:00",
+      "last_attempt": "2026-12-22T22:09:08+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
@@ -13399,8 +13399,8 @@
       "error": ""
     },
     "register-campus": {
-      "last_attempt": "2026-12-21T19:34:47+00:00",
-      "last_success": "2026-12-21T19:34:47+00:00",
+      "last_attempt": "2026-12-22T22:09:08+00:00",
+      "last_success": "2026-12-22T22:09:08+00:00",
       "status": "OK",
       "count": 25,
       "new": 0,
@@ -13409,8 +13409,8 @@
       "error": ""
     },
     "register-waste": {
-      "last_attempt": "2026-12-21T19:34:48+00:00",
-      "last_success": "2026-12-21T19:34:48+00:00",
+      "last_attempt": "2026-12-22T22:09:09+00:00",
+      "last_success": "2026-12-22T22:09:09+00:00",
       "status": "OK",
       "count": 25,
       "new": 0,
@@ -13419,18 +13419,18 @@
       "error": ""
     },
     "grants-nuclear": {
-      "last_attempt": "2026-12-21T19:34:49+00:00",
-      "last_success": "2026-12-21T19:34:49+00:00",
+      "last_attempt": "2026-12-22T22:09:09+00:00",
+      "last_success": "2026-12-22T22:09:09+00:00",
       "status": "OK",
       "count": 25,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "3fa2ef00a3367425c5e852c127530b98d151e67540a82b33bef1dd499060e831",
+      "snapshot_sha256": "db9b96d9c90c04b484a5194317266e1dfc931b59de6cb659313d2a07de913b20",
       "error": ""
     },
     "epa-fansteel": {
-      "last_attempt": "2026-12-21T19:34:50+00:00",
-      "last_success": "2026-12-21T19:34:50+00:00",
+      "last_attempt": "2026-12-22T22:09:11+00:00",
+      "last_success": "2026-12-22T22:09:11+00:00",
       "status": "OK",
       "count": 9,
       "new": 0,
@@ -13449,5 +13449,5 @@
       "error": ""
     }
   },
-  "last_run": "2026-12-22T16:57:00+00:00"
+  "last_run": "2026-12-22T22:09:20+00:00"
 }
