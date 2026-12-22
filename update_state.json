@@ -13294,8 +13294,8 @@
   ],
   "sources": {
     "oklahoma-record": {
-      "last_attempt": "2026-12-22T09:08:21+00:00",
-      "last_success": "2026-12-22T09:08:21+00:00",
+      "last_attempt": "2026-12-22T16:56:53+00:00",
+      "last_success": "2026-12-22T16:56:53+00:00",
       "status": "OK",
       "count": 31,
       "new": 0,
@@ -13324,53 +13324,53 @@
       "error": ""
     },
     "news-oklahoma": {
-      "last_attempt": "2026-12-22T09:08:21+00:00",
-      "last_success": "2026-12-22T09:08:21+00:00",
+      "last_attempt": "2026-12-22T16:56:53+00:00",
+      "last_success": "2026-12-22T16:56:53+00:00",
       "status": "OK",
       "count": 52,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "1de1b0ee711ed74f2775fbbb2b938674e130721405f9cde5966aa6c1334115f3",
+      "snapshot_sha256": "99a61f6d473deee5b7a136eb321208ae7fe868a02abf3d5f32493c23adeceabf",
       "error": ""
     },
     "news-altus": {
-      "last_attempt": "2026-12-22T09:08:21+00:00",
-      "last_success": "2026-12-22T09:08:21+00:00",
+      "last_attempt": "2026-12-22T16:56:54+00:00",
+      "last_success": "2026-12-22T16:56:54+00:00",
       "status": "OK",
       "count": 9,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "f7b6a0d40ac681d36bedf2cdc80c8ecfbc036c1a8b47d26b31d689fdfdcb5449",
+      "snapshot_sha256": "841d29d24d905ae5ef1726843f93d758e17ffc062c40cd046a8acc1e94305fd2",
       "error": ""
     },
     "news-projects": {
-      "last_attempt": "2026-12-22T09:08:22+00:00",
-      "last_success": "2026-12-22T09:08:22+00:00",
+      "last_attempt": "2026-12-22T16:56:54+00:00",
+      "last_success": "2026-12-22T16:56:54+00:00",
       "status": "OK",
-      "count": 25,
+      "count": 26,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "b1905ea65949cc53f5ba9c94457e21b73c5b19de90bc624862bfe4313a18cc2d",
+      "snapshot_sha256": "232e9a4a9e39ed7cf107c5a2375a827855b3c44c7f0cd7fed6e36d993dae5e29",
       "error": ""
     },
     "sec-oklo": {
-      "last_attempt": "2026-12-22T09:08:22+00:00",
+      "last_attempt": "2026-12-22T16:56:54+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-deep-isolation": {
-      "last_attempt": "2026-12-22T09:08:22+00:00",
+      "last_attempt": "2026-12-22T16:56:54+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-nuscale": {
-      "last_attempt": "2026-12-22T09:08:22+00:00",
+      "last_attempt": "2026-12-22T16:56:54+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "award-altus": {
-      "last_attempt": "2026-12-22T09:08:22+00:00",
-      "last_success": "2026-12-22T09:08:22+00:00",
+      "last_attempt": "2026-12-22T16:56:54+00:00",
+      "last_success": "2026-12-22T16:56:54+00:00",
       "status": "OK",
       "count": 2,
       "new": 0,
@@ -13379,8 +13379,8 @@
       "error": ""
     },
     "award-oklo": {
-      "last_attempt": "2026-12-22T09:08:23+00:00",
-      "last_success": "2026-12-22T09:08:23+00:00",
+      "last_attempt": "2026-12-22T16:56:58+00:00",
+      "last_success": "2026-12-22T16:56:58+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
@@ -13389,8 +13389,8 @@
       "error": ""
     },
     "award-deep": {
-      "last_attempt": "2026-12-22T09:08:24+00:00",
-      "last_success": "2026-12-22T09:08:24+00:00",
+      "last_attempt": "2026-12-22T16:56:59+00:00",
+      "last_success": "2026-12-22T16:56:59+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
@@ -13449,5 +13449,5 @@
       "error": ""
     }
   },
-  "last_run": "2026-12-22T09:08:25+00:00"
+  "last_run": "2026-12-22T16:57:00+00:00"
 }
