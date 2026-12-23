@@ -1,8 +1,33 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-22T22:09:20+00:00",
-  "event_count": 419,
+  "generated_at": "2026-12-23T02:34:33+00:00",
+  "event_count": 420,
   "events": [
+    {
+      "id": "97cb9f4231d9e9b3746f6213",
+      "source_id": "news-oklahoma",
+      "source": "News search (Google News RSS)",
+      "category": "News leads",
+      "topic": "Oklahoma campus",
+      "observed_at": "2026-12-23T02:34:27+00:00",
+      "change_type": "Changed metadata / bytes",
+      "review": "Unreviewed source lead",
+      "snapshot_sha256": "16bfc2efda12d0a14e935c0a8ef92d3e63d323abff38d5f1fbeb2dbd21ede29b",
+      "title": "A closer look at the initial NLIC selections—Part 2 - American Nuclear Society -- ANS",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUlp5V3VnanZPQ21uTHE2M1A1VllsOTc2MVFhRWc0dnlfM2stZ1Fpb3pwUFJPbFVORGZ4dmNoNEVWaXp2YzVvRzVsbEdhd2F2eFloYS1wbXVEU3BHeFI1Q2ZDZzg3M1VMcEpwUUpnaGstUTI0UFhIRHRRWE5tQjBNZDVMT1N2eXFKOEI1cGctOEVZbTA?oc=5",
+      "source_date": "2026-12-22",
+      "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+      "fields": {},
+      "publisher": "American Nuclear Society -- ANS",
+      "previous": {
+        "title": "A closer look at the initial NLIC selections—Part 2 - American Nuclear Society -- ANS",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUlp5V3VnanZPQ21uTHE2M1A1VllsOTc2MVFhRWc0dnlfM2stZ1Fpb3pwUFJPbFVORGZ4dmNoNEVWaXp2YzVvRzVsbEdhd2F2eFloYS1wbXVEU3BHeFI1Q2ZDZzg3M1VMcEpwUUpnaGstUTI0UFhIRHRRWE5tQjBNZDVMT1N2eXFKOEI1cGctOEVZbTA?oc=5",
+        "source_date": "2026-12-07",
+        "fields": {},
+        "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+        "publisher": "American Nuclear Society -- ANS"
+      }
+    },
     {
       "id": "e8d6a7a222875c4974bfec82",
       "source_id": "news-altus",
@@ -5706,27 +5731,6 @@
         "publication_date": "2026-08-14"
       },
       "publisher": ""
-    },
-    {
-      "id": "e219aef3d6d8017a4c0acf5e",
-      "source_id": "register-campus",
-      "source": "Federal Register",
-      "category": "Federal notices",
-      "topic": "Oklahoma campus",
-      "observed_at": "2026-12-02T22:43:27+00:00",
-      "change_type": "Initial collection",
-      "review": "Unreviewed source lead",
-      "snapshot_sha256": "e868fac560a9bf59a6b0d780338cf909c57038c50ffce4feb990552adddf5c7e",
-      "title": "Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media",
-      "url": "https://www.federalregister.gov/documents/2026/07/17/2026-14439/establishing-a-fixed-time-period-of-admission-and-an-extension-of-stay-procedure-for-nonimmigrant",
-      "source_date": "2026-07-17",
-      "detail": "Federal notice or rule metadata. Read the document to establish scope and effect.",
-      "fields": {
-        "document_number": "2026-14439",
-        "type": "Rule",
-        "publication_date": "2026-07-17"
-      },
-      "publisher": ""
     }
   ],
   "sources": [
@@ -5736,8 +5740,8 @@
       "category": "Government documents",
       "topic": "Oklahoma campus",
       "minutes": 60,
-      "last_attempt": "2026-12-22T22:09:06+00:00",
-      "last_success": "2026-12-22T22:09:06+00:00",
+      "last_attempt": "2026-12-23T02:34:27+00:00",
+      "last_success": "2026-12-23T02:34:27+00:00",
       "status": "OK",
       "count": 31,
       "new": 0,
@@ -5781,13 +5785,13 @@
       "category": "News leads",
       "topic": "Oklahoma campus",
       "minutes": 30,
-      "last_attempt": "2026-12-22T22:09:07+00:00",
-      "last_success": "2026-12-22T22:09:07+00:00",
+      "last_attempt": "2026-12-23T02:34:27+00:00",
+      "last_success": "2026-12-23T02:34:27+00:00",
       "status": "OK",
-      "count": 50,
+      "count": 52,
       "new": 0,
-      "changed": 0,
-      "snapshot_sha256": "3022cf2d1956fa92cc3061dd33e20dc630f3cd7c16f432bf9960a8b177fb1064",
+      "changed": 1,
+      "snapshot_sha256": "16bfc2efda12d0a14e935c0a8ef92d3e63d323abff38d5f1fbeb2dbd21ede29b",
       "error": ""
     },
     {
@@ -5796,13 +5800,13 @@
       "category": "News leads",
       "topic": "Altus / local energy",
       "minutes": 30,
-      "last_attempt": "2026-12-22T22:09:07+00:00",
-      "last_success": "2026-12-22T22:09:07+00:00",
+      "last_attempt": "2026-12-23T02:34:28+00:00",
+      "last_success": "2026-12-23T02:34:28+00:00",
       "status": "OK",
       "count": 9,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "d58435b9b32f155a7b1cf678946a8ebb10e843a212aa0ad34dbba7e9261ef14c",
+      "snapshot_sha256": "eb49a04889d07b57bb214aa51913f77ac8b741fd77dc2787f424caa5bf54acc4",
       "error": ""
     },
     {
@@ -5811,13 +5815,13 @@
       "category": "News leads",
       "topic": "Historical and corporate follow-up",
       "minutes": 60,
-      "last_attempt": "2026-12-22T22:09:08+00:00",
-      "last_success": "2026-12-22T22:09:08+00:00",
+      "last_attempt": "2026-12-23T02:34:28+00:00",
+      "last_success": "2026-12-23T02:34:28+00:00",
       "status": "OK",
-      "count": 26,
+      "count": 27,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "1f50d67ab19365b83e6852935e0daea5b169d0951d693f52ab68d05e056b0ec4",
+      "snapshot_sha256": "be01c56e4c25a58f33ed11e14125ec0d5d93e4571daba52a6d4085dfdeeb4dfc",
       "error": ""
     },
     {
@@ -5826,7 +5830,7 @@
       "category": "Corporate filings",
       "topic": "Oklo",
       "minutes": 60,
-      "last_attempt": "2026-12-22T22:09:08+00:00",
+      "last_attempt": "2026-12-23T02:34:28+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
@@ -5836,7 +5840,7 @@
       "category": "Corporate filings",
       "topic": "Deep Isolation",
       "minutes": 60,
-      "last_attempt": "2026-12-22T22:09:08+00:00",
+      "last_attempt": "2026-12-23T02:34:28+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
@@ -5846,7 +5850,7 @@
       "category": "Corporate filings",
       "topic": "NuScale",
       "minutes": 60,
-      "last_attempt": "2026-12-22T22:09:08+00:00",
+      "last_attempt": "2026-12-23T02:34:28+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
@@ -5856,13 +5860,13 @@
       "category": "Federal awards",
       "topic": "Altus / local energy",
       "minutes": 360,
-      "last_attempt": "2026-12-22T16:56:54+00:00",
-      "last_success": "2026-12-22T16:56:54+00:00",
+      "last_attempt": "2026-12-23T02:34:28+00:00",
+      "last_success": "2026-12-23T02:34:28+00:00",
       "status": "OK",
       "count": 2,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "53774f0c36c7ad69c7ee3e285049efbb9de66af03a6635fd23aae31f4b56edf1",
+      "snapshot_sha256": "cb9311e22ee31b702dd3cc0e13bd3b168de234a4c66a694f071cd73eef3d338c",
       "error": ""
     },
     {
@@ -5871,13 +5875,13 @@
       "category": "Federal awards",
       "topic": "Oklo",
       "minutes": 360,
-      "last_attempt": "2026-12-22T16:56:58+00:00",
-      "last_success": "2026-12-22T16:56:58+00:00",
+      "last_attempt": "2026-12-23T02:34:30+00:00",
+      "last_success": "2026-12-23T02:34:30+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "77824ed5f83785e50dc88c0b9c6afc98d18b8b726e78fdec55e3832a545171a8",
+      "snapshot_sha256": "4f3c45b655b5d280eb881e3581ca1cd8b6602e0e7e898a1e8cf1874dc280faa3",
       "error": ""
     },
     {
@@ -5886,13 +5890,13 @@
       "category": "Federal awards",
       "topic": "Deep Isolation",
       "minutes": 360,
-      "last_attempt": "2026-12-22T16:56:59+00:00",
-      "last_success": "2026-12-22T16:56:59+00:00",
+      "last_attempt": "2026-12-23T02:34:32+00:00",
+      "last_success": "2026-12-23T02:34:32+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "f19202c1c1ec8127f3d67f8d39415e0e1b795a6118f99148faef8a1385b0acf8",
+      "snapshot_sha256": "bb463f525a52d1cb6d724e04f829a2f84322b7ef1a0619a105528e1ebe86c1ab",
       "error": ""
     },
     {
