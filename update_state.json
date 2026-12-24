@@ -5467,6 +5467,19 @@
         "publisher": "Clearance Jobs"
       },
       "last_changed": "2026-12-24T08:59:00+00:00"
+    },
+    "news-altus|CBMiywFBVV95cUxOcnhBajhrZVRVZHVoR0VabmlMNVRrSVNDNG9VWmlHUzlpTEdkdEhhNV92YlN2emJnd1U4OUw1bjFTOHhsSnpFM1llLVVwaHZuNEtSWDJBMGNXODl4WVJPdWNqYmRwejZsendVbXM3RXE0TEtYNWpNZmg1OWFqaXFjTDB1a0NENC1RZkRyNDdPTE1KUnlVYk5lNkplSkV6S0M5M3ZKeGNmWC00Q0ZlV3Znclg5Zl95TWUyd21YWWlfbjlmM09rb040X2NJcw": {
+      "fingerprint": "d99cc819c5bf0cb6d59c50c5c46291a19ce7fa925c76a15fa0e1c999da31cd7d",
+      "record": {
+        "key": "CBMiywFBVV95cUxOcnhBajhrZVRVZHVoR0VabmlMNVRrSVNDNG9VWmlHUzlpTEdkdEhhNV92YlN2emJnd1U4OUw1bjFTOHhsSnpFM1llLVVwaHZuNEtSWDJBMGNXODl4WVJPdWNqYmRwejZsendVbXM3RXE0TEtYNWpNZmg1OWFqaXFjTDB1a0NENC1RZkRyNDdPTE1KUnlVYk5lNkplSkV6S0M5M3ZKeGNmWC00Q0ZlV3Znclg5Zl95TWUyd21YWWlfbjlmM09rb040X2NJcw",
+        "title": "Oklahoma's bid for nuclear hub could reshape energy landscape | Opinion - The Oklahoman",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcnhBajhrZVRVZHVoR0VabmlMNVRrSVNDNG9VWmlHUzlpTEdkdEhhNV92YlN2emJnd1U4OUw1bjFTOHhsSnpFM1llLVVwaHZuNEtSWDJBMGNXODl4WVJPdWNqYmRwejZsendVbXM3RXE0TEtYNWpNZmg1OWFqaXFjTDB1a0NENC1RZkRyNDdPTE1KUnlVYk5lNkplSkV6S0M5M3ZKeGNmWC00Q0ZlV3Znclg5Zl95TWUyd21YWWlfbjlmM09rb040X2NJcw?oc=5",
+        "source_date": "2026-12-24",
+        "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+        "fields": {},
+        "publisher": "The Oklahoman"
+      },
+      "last_changed": "2026-12-24T16:37:39+00:00"
     }
   },
   "events": [
@@ -13455,12 +13468,29 @@
         "detail": "News search result. Open the attributed publisher; report is not independently verified.",
         "publisher": "Oklahoma Farm Report"
       }
+    },
+    {
+      "id": "93958bf38a9e88bbd7dc8dbf",
+      "source_id": "news-altus",
+      "source": "News search (Google News RSS)",
+      "category": "News leads",
+      "topic": "Altus / local energy",
+      "observed_at": "2026-12-24T16:37:39+00:00",
+      "change_type": "Newly observed record",
+      "review": "Unreviewed source lead",
+      "snapshot_sha256": "32bf3bea42da8e265fa41af6f5e795111da1151a92c5652d350b63c0199ac47c",
+      "title": "Oklahoma's bid for nuclear hub could reshape energy landscape | Opinion - The Oklahoman",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcnhBajhrZVRVZHVoR0VabmlMNVRrSVNDNG9VWmlHUzlpTEdkdEhhNV92YlN2emJnd1U4OUw1bjFTOHhsSnpFM1llLVVwaHZuNEtSWDJBMGNXODl4WVJPdWNqYmRwejZsendVbXM3RXE0TEtYNWpNZmg1OWFqaXFjTDB1a0NENC1RZkRyNDdPTE1KUnlVYk5lNkplSkV6S0M5M3ZKeGNmWC00Q0ZlV3Znclg5Zl95TWUyd21YWWlfbjlmM09rb040X2NJcw?oc=5",
+      "source_date": "2026-12-24",
+      "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+      "fields": {},
+      "publisher": "The Oklahoman"
     }
   ],
   "sources": {
     "oklahoma-record": {
-      "last_attempt": "2026-12-24T08:59:00+00:00",
-      "last_success": "2026-12-24T08:59:00+00:00",
+      "last_attempt": "2026-12-24T16:37:38+00:00",
+      "last_success": "2026-12-24T16:37:38+00:00",
       "status": "OK",
       "count": 31,
       "new": 0,
@@ -13489,53 +13519,53 @@
       "error": ""
     },
     "news-oklahoma": {
-      "last_attempt": "2026-12-24T08:59:00+00:00",
-      "last_success": "2026-12-24T08:59:00+00:00",
+      "last_attempt": "2026-12-24T16:37:39+00:00",
+      "last_success": "2026-12-24T16:37:39+00:00",
       "status": "OK",
-      "count": 52,
-      "new": 2,
-      "changed": 1,
-      "snapshot_sha256": "46f60a5d334d30d49fe221026a82ecee52765152cd61edb5a4ed04a2b74c6de1",
+      "count": 49,
+      "new": 0,
+      "changed": 0,
+      "snapshot_sha256": "d4dc8996a2fe1a99a16b5a28aa2179c23f8382e8f1761654ee1b79807f2b15a1",
       "error": ""
     },
     "news-altus": {
-      "last_attempt": "2026-12-24T08:59:01+00:00",
-      "last_success": "2026-12-24T08:59:01+00:00",
+      "last_attempt": "2026-12-24T16:37:39+00:00",
+      "last_success": "2026-12-24T16:37:39+00:00",
       "status": "OK",
-      "count": 7,
-      "new": 0,
+      "count": 8,
+      "new": 1,
       "changed": 0,
-      "snapshot_sha256": "3204e9aba9c430290d64c7f1c79cefc5402319d9a00e002a8ab1f395175b3911",
+      "snapshot_sha256": "32bf3bea42da8e265fa41af6f5e795111da1151a92c5652d350b63c0199ac47c",
       "error": ""
     },
     "news-projects": {
-      "last_attempt": "2026-12-24T08:59:01+00:00",
-      "last_success": "2026-12-24T08:59:01+00:00",
+      "last_attempt": "2026-12-24T16:37:39+00:00",
+      "last_success": "2026-12-24T16:37:39+00:00",
       "status": "OK",
-      "count": 24,
+      "count": 22,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "0d8a102991914aaea536945a8e25c6995368b2bfaaf10fa68671e68674a4f34b",
+      "snapshot_sha256": "922b2e066c875a26edadce769595f3843373c4260c7f7d1d74f19aaf7afc1499",
       "error": ""
     },
     "sec-oklo": {
-      "last_attempt": "2026-12-24T08:59:01+00:00",
+      "last_attempt": "2026-12-24T16:37:39+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-deep-isolation": {
-      "last_attempt": "2026-12-24T08:59:01+00:00",
+      "last_attempt": "2026-12-24T16:37:39+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-nuscale": {
-      "last_attempt": "2026-12-24T08:59:01+00:00",
+      "last_attempt": "2026-12-24T16:37:39+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "award-altus": {
-      "last_attempt": "2026-12-24T08:59:01+00:00",
-      "last_success": "2026-12-24T08:59:01+00:00",
+      "last_attempt": "2026-12-24T16:37:39+00:00",
+      "last_success": "2026-12-24T16:37:39+00:00",
       "status": "OK",
       "count": 2,
       "new": 0,
@@ -13544,8 +13574,8 @@
       "error": ""
     },
     "award-oklo": {
-      "last_attempt": "2026-12-24T08:59:03+00:00",
-      "last_success": "2026-12-24T08:59:03+00:00",
+      "last_attempt": "2026-12-24T16:37:43+00:00",
+      "last_success": "2026-12-24T16:37:43+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
@@ -13554,8 +13584,8 @@
       "error": ""
     },
     "award-deep": {
-      "last_attempt": "2026-12-24T08:59:10+00:00",
-      "last_success": "2026-12-24T08:59:10+00:00",
+      "last_attempt": "2026-12-24T16:37:46+00:00",
+      "last_success": "2026-12-24T16:37:46+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
@@ -13604,15 +13634,15 @@
       "error": ""
     },
     "gleif-westinghouse": {
-      "last_attempt": "2026-12-17T15:25:40+00:00",
-      "last_success": "2026-12-17T15:25:40+00:00",
+      "last_attempt": "2026-12-24T16:37:50+00:00",
+      "last_success": "2026-12-24T16:37:50+00:00",
       "status": "OK",
       "count": 1,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "54e214296ea07fe4b3565f335f08069ede24f3ab07859846cf2ff2744ee99f65",
+      "snapshot_sha256": "3240bc131aecd176c498fb27094b1c90f8ec70e27b35ec43b193f8828f3478e0",
       "error": ""
     }
   },
-  "last_run": "2026-12-24T08:59:15+00:00"
+  "last_run": "2026-12-24T16:37:50+00:00"
 }
