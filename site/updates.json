@@ -1,8 +1,58 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T21:39:01+00:00",
-  "event_count": 426,
+  "generated_at": "2026-12-25T01:55:46+00:00",
+  "event_count": 428,
   "events": [
+    {
+      "id": "32b17bcdcf165eb1d640942e",
+      "source_id": "news-oklahoma",
+      "source": "News search (Google News RSS)",
+      "category": "News leads",
+      "topic": "Oklahoma campus",
+      "observed_at": "2026-12-25T01:55:38+00:00",
+      "change_type": "Changed metadata / bytes",
+      "review": "Unreviewed source lead",
+      "snapshot_sha256": "7ea783069abaf4f54f45ff94863d9c39d6f5a2081c7103bb500c5cfdde0be367",
+      "title": "Senator James Lankford Discusses Oklahoma Nuclear Campus, Farm Bill Push, and Permitting Reform - Oklahoma Farm Report",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVVpQSmZXSE9qRTdSYnd0VENIRmxhT0lLZmhmcTA4SFhyUnJDZWNpTm5RLTdXc2xUZFdUZFVqMC1jVWVNOG1hdnVyLS1nQ2Jtenl5SFZxSjJBYkNMM0pUaEZyQkQ0eHJKYU9BWllFUm5GOVYtYjg0TXF6bGZ6TnNOSFZhWDlKSHQxY2VpYTg2VW9xX0hyaUh2Z3VUdlUtRkdUWFRHRndXWGNmNmJyNDd2UHVheUg1TFdTOFM4RVZjU0IzRWxEQ1I0azJTeWE3eUd2b1ZrSmlrZzN1Ykps?oc=5",
+      "source_date": "2026-12-18",
+      "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+      "fields": {},
+      "publisher": "Oklahoma Farm Report",
+      "previous": {
+        "title": "Senator James Lankford Discusses Oklahoma Nuclear Campus, Farm Bill Push, and Permitting Reform - Oklahoma Farm Report",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVVpQSmZXSE9qRTdSYnd0VENIRmxhT0lLZmhmcTA4SFhyUnJDZWNpTm5RLTdXc2xUZFdUZFVqMC1jVWVNOG1hdnVyLS1nQ2Jtenl5SFZxSjJBYkNMM0pUaEZyQkQ0eHJKYU9BWllFUm5GOVYtYjg0TXF6bGZ6TnNOSFZhWDlKSHQxY2VpYTg2VW9xX0hyaUh2Z3VUdlUtRkdUWFRHRndXWGNmNmJyNDd2UHVheUg1TFdTOFM4RVZjU0IzRWxEQ1I0azJTeWE3eUd2b1ZrSmlrZzN1Ykps?oc=5",
+        "source_date": "2026-12-11",
+        "fields": {},
+        "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+        "publisher": "Oklahoma Farm Report"
+      }
+    },
+    {
+      "id": "6e3f9e59aea8c8dda7a27fea",
+      "source_id": "news-oklahoma",
+      "source": "News search (Google News RSS)",
+      "category": "News leads",
+      "topic": "Oklahoma campus",
+      "observed_at": "2026-12-25T01:55:38+00:00",
+      "change_type": "Changed metadata / bytes",
+      "review": "Unreviewed source lead",
+      "snapshot_sha256": "7ea783069abaf4f54f45ff94863d9c39d6f5a2081c7103bb500c5cfdde0be367",
+      "title": "Scott Mitchell talks energy with Jerry Bohnen-Nuclear Lifecycle campus and permitting reform impacts - Oklahoma Energy Today",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOENYRS00YThMd2M1VU91VXNtam9xZUt3VjZmX1pwc2ZZVXhiaXBsZ2dSZHBocDJrbXcyNkRMQTAxZjhtVUpGdVlWelJrSEY5M2JfTGlJZTJEUVJ3RG82OHBDOVB6N29FUUtURGE4dmVXUlMxcHBPZE4ydHBUaGVVQmJPWlpPWVpaZGJ5R0NuLVdRcTZOdkxMREhZT3cweklHVExwbjJvRTZOQTNIVUl4d1RGUEZha0I4Nmk5cGZiZWpZUkgyMmJfd25SSDB1UFZJ?oc=5",
+      "source_date": "2026-12-06",
+      "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+      "fields": {},
+      "publisher": "Oklahoma Energy Today",
+      "previous": {
+        "title": "Scott Mitchell talks energy with Jerry Bohnen-Nuclear Lifecycle campus and permitting reform impacts - Oklahoma Energy Today",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOENYRS00YThMd2M1VU91VXNtam9xZUt3VjZmX1pwc2ZZVXhiaXBsZ2dSZHBocDJrbXcyNkRMQTAxZjhtVUpGdVlWelJrSEY5M2JfTGlJZTJEUVJ3RG82OHBDOVB6N29FUUtURGE4dmVXUlMxcHBPZE4ydHBUaGVVQmJPWlpPWVpaZGJ5R0NuLVdRcTZOdkxMREhZT3cweklHVExwbjJvRTZOQTNIVUl4d1RGUEZha0I4Nmk5cGZiZWpZUkgyMmJfd25SSDB1UFZJ?oc=5",
+        "source_date": "2026-12-07",
+        "fields": {},
+        "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+        "publisher": "Oklahoma Energy Today"
+      }
+    },
     {
       "id": "93958bf38a9e88bbd7dc8dbf",
       "source_id": "news-altus",
@@ -5681,48 +5731,6 @@
         "publication_date": "2026-05-07"
       },
       "publisher": ""
-    },
-    {
-      "id": "c0aa8139f1b7fef97e0884cf",
-      "source_id": "register-waste",
-      "source": "Federal Register",
-      "category": "Federal notices",
-      "topic": "Waste and safety",
-      "observed_at": "2026-12-02T22:43:28+00:00",
-      "change_type": "Initial collection",
-      "review": "Unreviewed source lead",
-      "snapshot_sha256": "4171047d1426432e41588b2d07dc05dde1163693ec0412d5b95ffa7b223c0a6c",
-      "title": "Licensing Requirements for Microreactors and Other Reactors With Comparable Risk Profiles",
-      "url": "https://www.federalregister.gov/documents/2026/05/01/2026-08550/licensing-requirements-for-microreactors-and-other-reactors-with-comparable-risk-profiles",
-      "source_date": "2026-05-01",
-      "detail": "Federal notice or rule metadata. Read the document to establish scope and effect.",
-      "fields": {
-        "document_number": "2026-08550",
-        "type": "Proposed Rule",
-        "publication_date": "2026-05-01"
-      },
-      "publisher": ""
-    },
-    {
-      "id": "3327921a62476488a50eff74",
-      "source_id": "register-waste",
-      "source": "Federal Register",
-      "category": "Federal notices",
-      "topic": "Waste and safety",
-      "observed_at": "2026-12-02T22:43:28+00:00",
-      "change_type": "Initial collection",
-      "review": "Unreviewed source lead",
-      "snapshot_sha256": "4171047d1426432e41588b2d07dc05dde1163693ec0412d5b95ffa7b223c0a6c",
-      "title": "Generic Environmental Impact Statement for Licensing of New Nuclear Reactors",
-      "url": "https://www.federalregister.gov/documents/2026/04/24/2026-08015/generic-environmental-impact-statement-for-licensing-of-new-nuclear-reactors",
-      "source_date": "2026-04-24",
-      "detail": "Federal notice or rule metadata. Read the document to establish scope and effect.",
-      "fields": {
-        "document_number": "2026-08015",
-        "type": "Rule",
-        "publication_date": "2026-04-24"
-      },
-      "publisher": ""
     }
   ],
   "sources": [
@@ -5732,8 +5740,8 @@
       "category": "Government documents",
       "topic": "Oklahoma campus",
       "minutes": 60,
-      "last_attempt": "2026-12-24T21:38:59+00:00",
-      "last_success": "2026-12-24T21:38:59+00:00",
+      "last_attempt": "2026-12-25T01:55:38+00:00",
+      "last_success": "2026-12-25T01:55:38+00:00",
       "status": "OK",
       "count": 31,
       "new": 0,
@@ -5777,13 +5785,13 @@
       "category": "News leads",
       "topic": "Oklahoma campus",
       "minutes": 30,
-      "last_attempt": "2026-12-24T21:39:00+00:00",
-      "last_success": "2026-12-24T21:39:00+00:00",
+      "last_attempt": "2026-12-25T01:55:38+00:00",
+      "last_success": "2026-12-25T01:55:38+00:00",
       "status": "OK",
       "count": 50,
       "new": 0,
-      "changed": 0,
-      "snapshot_sha256": "5a81b2d5b31499e2cc384d607c59d5c2290fda64904506ce8413cabf1129f513",
+      "changed": 2,
+      "snapshot_sha256": "7ea783069abaf4f54f45ff94863d9c39d6f5a2081c7103bb500c5cfdde0be367",
       "error": ""
     },
     {
@@ -5792,13 +5800,13 @@
       "category": "News leads",
       "topic": "Altus / local energy",
       "minutes": 30,
-      "last_attempt": "2026-12-24T21:39:00+00:00",
-      "last_success": "2026-12-24T21:39:00+00:00",
+      "last_attempt": "2026-12-25T01:55:38+00:00",
+      "last_success": "2026-12-25T01:55:38+00:00",
       "status": "OK",
       "count": 9,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "7c6ba77b6ecf8852d8d1bae2706a4ebc27fa207c480f9fa1cd94a552385ef173",
+      "snapshot_sha256": "bfd70a755b9b4c642064a01bb0885798935392c912154d282f5ea917358c1f8f",
       "error": ""
     },
     {
@@ -5807,13 +5815,13 @@
       "category": "News leads",
       "topic": "Historical and corporate follow-up",
       "minutes": 60,
-      "last_attempt": "2026-12-24T21:39:00+00:00",
-      "last_success": "2026-12-24T21:39:00+00:00",
+      "last_attempt": "2026-12-25T01:55:39+00:00",
+      "last_success": "2026-12-25T01:55:39+00:00",
       "status": "OK",
-      "count": 24,
+      "count": 23,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "68db474e27ad4316df96139b0bf4fc878bf69ac61f50014ea135134f601d0cea",
+      "snapshot_sha256": "96aad1f7b2e4118349d18bb4a9861415a401a536e3c7d01d7c5b75a495ee56cb",
       "error": ""
     },
     {
@@ -5822,7 +5830,7 @@
       "category": "Corporate filings",
       "topic": "Oklo",
       "minutes": 60,
-      "last_attempt": "2026-12-24T21:39:01+00:00",
+      "last_attempt": "2026-12-25T01:55:39+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
@@ -5832,7 +5840,7 @@
       "category": "Corporate filings",
       "topic": "Deep Isolation",
       "minutes": 60,
-      "last_attempt": "2026-12-24T21:39:01+00:00",
+      "last_attempt": "2026-12-25T01:55:39+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
@@ -5842,7 +5850,7 @@
       "category": "Corporate filings",
       "topic": "NuScale",
       "minutes": 60,
-      "last_attempt": "2026-12-24T21:39:01+00:00",
+      "last_attempt": "2026-12-25T01:55:39+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
@@ -5852,13 +5860,13 @@
       "category": "Federal awards",
       "topic": "Altus / local energy",
       "minutes": 360,
-      "last_attempt": "2026-12-24T16:37:39+00:00",
-      "last_success": "2026-12-24T16:37:39+00:00",
+      "last_attempt": "2026-12-25T01:55:39+00:00",
+      "last_success": "2026-12-25T01:55:39+00:00",
       "status": "OK",
       "count": 2,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "499c22f8ec65e67d7129a8708214ee0d733d4f37bb3ae0b69cff7bea489b9bee",
+      "snapshot_sha256": "b4da6cbd50e3acb379292f7b635eeb8e58aa4ed4b102aeb16569e57ff0eaebcc",
       "error": ""
     },
     {
@@ -5867,13 +5875,13 @@
       "category": "Federal awards",
       "topic": "Oklo",
       "minutes": 360,
-      "last_attempt": "2026-12-24T16:37:43+00:00",
-      "last_success": "2026-12-24T16:37:43+00:00",
+      "last_attempt": "2026-12-25T01:55:43+00:00",
+      "last_success": "2026-12-25T01:55:43+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "dc7c056fe956c1804a9ea90065e2c66ab67c711591e2f45119596052ebac4b3f",
+      "snapshot_sha256": "1f6c5529f4bc885ad2eb045146ac196334ec491f0076c1e7fd558e96fccf09c4",
       "error": ""
     },
     {
@@ -5882,13 +5890,13 @@
       "category": "Federal awards",
       "topic": "Deep Isolation",
       "minutes": 360,
-      "last_attempt": "2026-12-24T16:37:46+00:00",
-      "last_success": "2026-12-24T16:37:46+00:00",
+      "last_attempt": "2026-12-25T01:55:44+00:00",
+      "last_success": "2026-12-25T01:55:44+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "011aaa784b07329321a8ca771ad484c86cf9c24897e92ccdd4fe39e56d46df95",
+      "snapshot_sha256": "db2d35b2821022e3e73ea1960d614c09f0766c50ac8f272eacdd673157b06365",
       "error": ""
     },
     {
