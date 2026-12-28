@@ -5506,6 +5506,19 @@
         "publisher": "MLQ.ai"
       },
       "last_changed": "2026-12-26T15:45:28+00:00"
+    },
+    "news-oklahoma|CBMitAFBVV95cUxQSHh6ZDBKajg1b2tHcnN3LTAxWXBCLXI4VDVQZ3pYN0s4ZmZzYS1pUzVDWlg1cmJuU3laUXBiSWJNYk5yek9jX2IzUkJETGg5RUVtbTZUV3lLS2NQT25qMHk5dEdDdE4ydTZsRm5tQ2ktRHNocDhwTTZlZHptaXNERnVnTXg4c0JGNXR2cjNoVDM2eW1FVEpDbEdLak1RdW5VWHY1YmVmTnlzVElfZ2VySDVlZ24": {
+      "fingerprint": "52114b1da4451ff085d8ee42346d4bfa40d390ba6ee5d12994a7cea432fc1ac3",
+      "record": {
+        "key": "CBMitAFBVV95cUxQSHh6ZDBKajg1b2tHcnN3LTAxWXBCLXI4VDVQZ3pYN0s4ZmZzYS1pUzVDWlg1cmJuU3laUXBiSWJNYk5yek9jX2IzUkJETGg5RUVtbTZUV3lLS2NQT25qMHk5dEdDdE4ydTZsRm5tQ2ktRHNocDhwTTZlZHptaXNERnVnTXg4c0JGNXR2cjNoVDM2eW1FVEpDbEdLak1RdW5VWHY1YmVmTnlzVElfZ2VySDVlZ24",
+        "title": "Northwest Oklahoma we want to hear from you - Woodward News",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSHh6ZDBKajg1b2tHcnN3LTAxWXBCLXI4VDVQZ3pYN0s4ZmZzYS1pUzVDWlg1cmJuU3laUXBiSWJNYk5yek9jX2IzUkJETGg5RUVtbTZUV3lLS2NQT25qMHk5dEdDdE4ydTZsRm5tQ2ktRHNocDhwTTZlZHptaXNERnVnTXg4c0JGNXR2cjNoVDM2eW1FVEpDbEdLak1RdW5VWHY1YmVmTnlzVElfZ2VySDVlZ24?oc=5",
+        "source_date": "2026-12-22",
+        "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+        "fields": {},
+        "publisher": "Woodward News"
+      },
+      "last_changed": "2026-12-28T20:10:14+00:00"
     }
   },
   "events": [
@@ -13720,12 +13733,29 @@
         "detail": "News search result. Open the attributed publisher; report is not independently verified.",
         "publisher": "KOCO"
       }
+    },
+    {
+      "id": "9fe55bbafbf6f1dbfcf105f2",
+      "source_id": "news-oklahoma",
+      "source": "News search (Google News RSS)",
+      "category": "News leads",
+      "topic": "Oklahoma campus",
+      "observed_at": "2026-12-28T20:10:14+00:00",
+      "change_type": "Newly observed record",
+      "review": "Unreviewed source lead",
+      "snapshot_sha256": "b03912fee18c82419da1c478f5e1e659d0ae21e986bd31d4bd7785d86f4607b5",
+      "title": "Northwest Oklahoma we want to hear from you - Woodward News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSHh6ZDBKajg1b2tHcnN3LTAxWXBCLXI4VDVQZ3pYN0s4ZmZzYS1pUzVDWlg1cmJuU3laUXBiSWJNYk5yek9jX2IzUkJETGg5RUVtbTZUV3lLS2NQT25qMHk5dEdDdE4ydTZsRm5tQ2ktRHNocDhwTTZlZHptaXNERnVnTXg4c0JGNXR2cjNoVDM2eW1FVEpDbEdLak1RdW5VWHY1YmVmTnlzVElfZ2VySDVlZ24?oc=5",
+      "source_date": "2026-12-22",
+      "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+      "fields": {},
+      "publisher": "Woodward News"
     }
   ],
   "sources": {
     "oklahoma-record": {
-      "last_attempt": "2026-12-28T08:53:49+00:00",
-      "last_success": "2026-12-28T08:53:49+00:00",
+      "last_attempt": "2026-12-28T20:10:13+00:00",
+      "last_success": "2026-12-28T20:10:13+00:00",
       "status": "OK",
       "count": 31,
       "new": 0,
@@ -13734,8 +13764,8 @@
       "error": ""
     },
     "oklahoma-mou": {
-      "last_attempt": "2026-12-27T16:40:44+00:00",
-      "last_success": "2026-12-27T16:40:44+00:00",
+      "last_attempt": "2026-12-28T20:10:13+00:00",
+      "last_success": "2026-12-28T20:10:13+00:00",
       "status": "OK",
       "count": 1,
       "new": 0,
@@ -13744,8 +13774,8 @@
       "error": ""
     },
     "oklahoma-proposal": {
-      "last_attempt": "2026-12-27T16:40:45+00:00",
-      "last_success": "2026-12-27T16:40:45+00:00",
+      "last_attempt": "2026-12-28T20:10:14+00:00",
+      "last_success": "2026-12-28T20:10:14+00:00",
       "status": "OK",
       "count": 1,
       "new": 0,
@@ -13754,53 +13784,53 @@
       "error": ""
     },
     "news-oklahoma": {
-      "last_attempt": "2026-12-28T08:53:49+00:00",
-      "last_success": "2026-12-28T08:53:49+00:00",
+      "last_attempt": "2026-12-28T20:10:14+00:00",
+      "last_success": "2026-12-28T20:10:14+00:00",
       "status": "OK",
-      "count": 52,
-      "new": 0,
+      "count": 53,
+      "new": 1,
       "changed": 0,
-      "snapshot_sha256": "3dbcbc84f65b8aec818ec316c9c87836ea4206563ea3ad7083e36dd7a6ed71f0",
+      "snapshot_sha256": "b03912fee18c82419da1c478f5e1e659d0ae21e986bd31d4bd7785d86f4607b5",
       "error": ""
     },
     "news-altus": {
-      "last_attempt": "2026-12-28T08:53:50+00:00",
-      "last_success": "2026-12-28T08:53:50+00:00",
+      "last_attempt": "2026-12-28T20:10:15+00:00",
+      "last_success": "2026-12-28T20:10:15+00:00",
       "status": "OK",
-      "count": 9,
+      "count": 8,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "935c4c2ff496934b3bde31325ba55e533b0abfa4c3f61a4b46fb5a85fb694bcd",
+      "snapshot_sha256": "5fd746f931fe1229c0181195eb817b9b46b006a67ea344de78e472e840b5dc95",
       "error": ""
     },
     "news-projects": {
-      "last_attempt": "2026-12-28T08:53:50+00:00",
-      "last_success": "2026-12-28T08:53:50+00:00",
+      "last_attempt": "2026-12-28T20:10:15+00:00",
+      "last_success": "2026-12-28T20:10:15+00:00",
       "status": "OK",
       "count": 22,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "d6f574f90108ebf2fe7e4d290157a354efd9c707e0fef0e147af84114cd3bed4",
+      "snapshot_sha256": "62cc3d8ceaf6b59196c353b1b8e5e265550e4f46d5d1d96d52924029229233df",
       "error": ""
     },
     "sec-oklo": {
-      "last_attempt": "2026-12-28T08:53:51+00:00",
+      "last_attempt": "2026-12-28T20:10:15+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-deep-isolation": {
-      "last_attempt": "2026-12-28T08:53:51+00:00",
+      "last_attempt": "2026-12-28T20:10:15+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-nuscale": {
-      "last_attempt": "2026-12-28T08:53:51+00:00",
+      "last_attempt": "2026-12-28T20:10:15+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "award-altus": {
-      "last_attempt": "2026-12-28T08:53:51+00:00",
-      "last_success": "2026-12-28T08:53:51+00:00",
+      "last_attempt": "2026-12-28T20:10:15+00:00",
+      "last_success": "2026-12-28T20:10:15+00:00",
       "status": "OK",
       "count": 2,
       "new": 0,
@@ -13809,8 +13839,8 @@
       "error": ""
     },
     "award-oklo": {
-      "last_attempt": "2026-12-28T08:53:53+00:00",
-      "last_success": "2026-12-28T08:53:53+00:00",
+      "last_attempt": "2026-12-28T20:10:21+00:00",
+      "last_success": "2026-12-28T20:10:21+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
@@ -13819,8 +13849,8 @@
       "error": ""
     },
     "award-deep": {
-      "last_attempt": "2026-12-28T08:53:53+00:00",
-      "last_success": "2026-12-28T08:53:53+00:00",
+      "last_attempt": "2026-12-28T20:10:31+00:00",
+      "last_success": "2026-12-28T20:10:31+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
@@ -13829,8 +13859,8 @@
       "error": ""
     },
     "register-campus": {
-      "last_attempt": "2026-12-27T16:41:17+00:00",
-      "last_success": "2026-12-27T16:41:17+00:00",
+      "last_attempt": "2026-12-28T20:10:33+00:00",
+      "last_success": "2026-12-28T20:10:33+00:00",
       "status": "OK",
       "count": 25,
       "new": 0,
@@ -13839,8 +13869,8 @@
       "error": ""
     },
     "register-waste": {
-      "last_attempt": "2026-12-27T16:41:19+00:00",
-      "last_success": "2026-12-27T16:41:19+00:00",
+      "last_attempt": "2026-12-28T20:10:34+00:00",
+      "last_success": "2026-12-28T20:10:34+00:00",
       "status": "OK",
       "count": 25,
       "new": 0,
@@ -13849,18 +13879,18 @@
       "error": ""
     },
     "grants-nuclear": {
-      "last_attempt": "2026-12-27T16:41:19+00:00",
-      "last_success": "2026-12-27T16:41:19+00:00",
+      "last_attempt": "2026-12-28T20:10:35+00:00",
+      "last_success": "2026-12-28T20:10:35+00:00",
       "status": "OK",
       "count": 25,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "a53c13313ee0efcd4bb560c35bc59e839ba212d191cb3ca2231f50abb5d0564d",
+      "snapshot_sha256": "f860b7731913b038a021471cfebf85d919350eab0fe23d56deee7d306339a511",
       "error": ""
     },
     "epa-fansteel": {
-      "last_attempt": "2026-12-27T16:41:20+00:00",
-      "last_success": "2026-12-27T16:41:20+00:00",
+      "last_attempt": "2026-12-28T20:10:36+00:00",
+      "last_success": "2026-12-28T20:10:36+00:00",
       "status": "OK",
       "count": 9,
       "new": 0,
@@ -13879,5 +13909,5 @@
       "error": ""
     }
   },
-  "last_run": "2026-12-28T08:53:56+00:00"
+  "last_run": "2026-12-28T20:10:46+00:00"
 }
