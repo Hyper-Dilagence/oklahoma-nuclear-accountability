@@ -4386,17 +4386,17 @@
       "last_changed": "2026-12-11T20:12:21+00:00"
     },
     "news-projects|CBMirgFBVV95cUxPZFNseDVYUnFNS0s2MXZTMUQwNDhNU2FRRGt1TnZxR3F3b19KM0tFbDZ5LXZBWDI3dndMQkVzYTJqZjVFMXZBMHVHRUlESlF5WE53NFYteXlwWTk2M1FVOGhYSU1NWFg4cENUamlCVlNMenZ1dGR5XzVFOEZPTWE4VHA4WFZkRUxRSGpDSzktQTVpOE1wT0VtZkloWklQUk90Z1hIM04tQWdfQW9hR2c": {
-      "fingerprint": "bd968c859b6a29ff78c5d6716d63f6b9cf0a7d282a4c76a622543529c132ea51",
+      "fingerprint": "0c9d7a28c46a55f934b0d53a11de0dcbc6e4d3ccbf7a6fa1d7c237c53456c372",
       "record": {
         "key": "CBMirgFBVV95cUxPZFNseDVYUnFNS0s2MXZTMUQwNDhNU2FRRGt1TnZxR3F3b19KM0tFbDZ5LXZBWDI3dndMQkVzYTJqZjVFMXZBMHVHRUlESlF5WE53NFYteXlwWTk2M1FVOGhYSU1NWFg4cENUamlCVlNMenZ1dGR5XzVFOEZPTWE4VHA4WFZkRUxRSGpDSzktQTVpOE1wT0VtZkloWklQUk90Z1hIM04tQWdfQW9hR2c",
-        "title": "Watch Oklo CEO and Deep Isolation CEO on Nuclear Waste Partnership - Bloomberg",
+        "title": "Watch Oklo CEO and Deep Isolation CEO on Nuclear Waste Partnership - Bloomberg.com",
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZFNseDVYUnFNS0s2MXZTMUQwNDhNU2FRRGt1TnZxR3F3b19KM0tFbDZ5LXZBWDI3dndMQkVzYTJqZjVFMXZBMHVHRUlESlF5WE53NFYteXlwWTk2M1FVOGhYSU1NWFg4cENUamlCVlNMenZ1dGR5XzVFOEZPTWE4VHA4WFZkRUxRSGpDSzktQTVpOE1wT0VtZkloWklQUk90Z1hIM04tQWdfQW9hR2c?oc=5",
         "source_date": "2026-12-11",
         "detail": "News search result. Open the attributed publisher; report is not independently verified.",
         "fields": {},
-        "publisher": "Bloomberg"
+        "publisher": "Bloomberg.com"
       },
-      "last_changed": "2026-12-29T19:14:23+00:00"
+      "last_changed": "2026-12-30T17:06:02+00:00"
     },
     "news-projects|CBMikwFBVV95cUxPZFFCSFlsZ1hIQjZqN0JZaHdMTGFVR1JSUjBXX040QldfdDlhbmJhZXlaeDJQWHhncFZ0QlB3bVEyYnR6Q2pJaVdWSUV3RFlmbFBSdHZDWkhtRkhVd0FDb3Q3VmdyVG1ReVhPaWwxWUxPNGtydW5KVUYyX0htSExNb0s2MnpmMXhZc3lKdWM3WXJXSFU": {
       "fingerprint": "2df8c72e0e68585e7f9124c62eee79936582b48cd79beaaa91223a8ed6bd834b",
@@ -14050,12 +14050,37 @@
         "detail": "News search result. Open the attributed publisher; report is not independently verified.",
         "publisher": "Energies Media"
       }
+    },
+    {
+      "id": "74d1c6b5c03dc4e8a65c6f25",
+      "source_id": "news-projects",
+      "source": "News search (Google News RSS)",
+      "category": "News leads",
+      "topic": "Historical and corporate follow-up",
+      "observed_at": "2026-12-30T17:06:02+00:00",
+      "change_type": "Changed metadata / bytes",
+      "review": "Unreviewed source lead",
+      "snapshot_sha256": "d25dac3acc09af3d39531167a5a54cd3022d0ef6e852930e5bbb2315beba82a8",
+      "title": "Watch Oklo CEO and Deep Isolation CEO on Nuclear Waste Partnership - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZFNseDVYUnFNS0s2MXZTMUQwNDhNU2FRRGt1TnZxR3F3b19KM0tFbDZ5LXZBWDI3dndMQkVzYTJqZjVFMXZBMHVHRUlESlF5WE53NFYteXlwWTk2M1FVOGhYSU1NWFg4cENUamlCVlNMenZ1dGR5XzVFOEZPTWE4VHA4WFZkRUxRSGpDSzktQTVpOE1wT0VtZkloWklQUk90Z1hIM04tQWdfQW9hR2c?oc=5",
+      "source_date": "2026-12-11",
+      "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+      "fields": {},
+      "publisher": "Bloomberg.com",
+      "previous": {
+        "title": "Watch Oklo CEO and Deep Isolation CEO on Nuclear Waste Partnership - Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZFNseDVYUnFNS0s2MXZTMUQwNDhNU2FRRGt1TnZxR3F3b19KM0tFbDZ5LXZBWDI3dndMQkVzYTJqZjVFMXZBMHVHRUlESlF5WE53NFYteXlwWTk2M1FVOGhYSU1NWFg4cENUamlCVlNMenZ1dGR5XzVFOEZPTWE4VHA4WFZkRUxRSGpDSzktQTVpOE1wT0VtZkloWklQUk90Z1hIM04tQWdfQW9hR2c?oc=5",
+        "source_date": "2026-12-11",
+        "fields": {},
+        "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+        "publisher": "Bloomberg"
+      }
     }
   ],
   "sources": {
     "oklahoma-record": {
-      "last_attempt": "2026-12-30T08:00:25+00:00",
-      "last_success": "2026-12-30T08:00:25+00:00",
+      "last_attempt": "2026-12-30T17:06:02+00:00",
+      "last_success": "2026-12-30T17:06:02+00:00",
       "status": "OK",
       "count": 31,
       "new": 0,
@@ -14084,53 +14109,53 @@
       "error": ""
     },
     "news-oklahoma": {
-      "last_attempt": "2026-12-30T08:00:25+00:00",
-      "last_success": "2026-12-30T08:00:25+00:00",
+      "last_attempt": "2026-12-30T17:06:02+00:00",
+      "last_success": "2026-12-30T17:06:02+00:00",
       "status": "OK",
       "count": 57,
-      "new": 1,
+      "new": 0,
       "changed": 0,
-      "snapshot_sha256": "c575643e47c6980dd42b3a70d00853e68058719e4c0827deed6206b49bf538b5",
+      "snapshot_sha256": "e29aae2bc74abe977b2eef7b3224917ef2d7a67d60cc820bcf6b95566c42419c",
       "error": ""
     },
     "news-altus": {
-      "last_attempt": "2026-12-30T08:00:25+00:00",
-      "last_success": "2026-12-30T08:00:25+00:00",
+      "last_attempt": "2026-12-30T17:06:02+00:00",
+      "last_success": "2026-12-30T17:06:02+00:00",
       "status": "OK",
       "count": 9,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "52be4b3c24ce31049fc5084f72f5e073383fbf233f21ea9d6c40b50b920da357",
+      "snapshot_sha256": "0b5ce9f3d56df6aa0aa7c33a65df0fbe878a59f27c92f323381cd05ca378ced4",
       "error": ""
     },
     "news-projects": {
-      "last_attempt": "2026-12-30T08:00:25+00:00",
-      "last_success": "2026-12-30T08:00:25+00:00",
+      "last_attempt": "2026-12-30T17:06:02+00:00",
+      "last_success": "2026-12-30T17:06:02+00:00",
       "status": "OK",
       "count": 26,
       "new": 0,
       "changed": 1,
-      "snapshot_sha256": "d6a6b64c6bf57ef0ee7e7967cd96d7246fe86a845c7f916ec91b6a3a26d0d6ac",
+      "snapshot_sha256": "d25dac3acc09af3d39531167a5a54cd3022d0ef6e852930e5bbb2315beba82a8",
       "error": ""
     },
     "sec-oklo": {
-      "last_attempt": "2026-12-30T08:00:26+00:00",
+      "last_attempt": "2026-12-30T17:06:03+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-deep-isolation": {
-      "last_attempt": "2026-12-30T08:00:26+00:00",
+      "last_attempt": "2026-12-30T17:06:03+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-nuscale": {
-      "last_attempt": "2026-12-30T08:00:26+00:00",
+      "last_attempt": "2026-12-30T17:06:03+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "award-altus": {
-      "last_attempt": "2026-12-30T08:00:26+00:00",
-      "last_success": "2026-12-30T08:00:26+00:00",
+      "last_attempt": "2026-12-30T17:06:03+00:00",
+      "last_success": "2026-12-30T17:06:03+00:00",
       "status": "OK",
       "count": 2,
       "new": 0,
@@ -14139,8 +14164,8 @@
       "error": ""
     },
     "award-oklo": {
-      "last_attempt": "2026-12-30T08:00:34+00:00",
-      "last_success": "2026-12-30T08:00:34+00:00",
+      "last_attempt": "2026-12-30T17:06:08+00:00",
+      "last_success": "2026-12-30T17:06:08+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
@@ -14149,8 +14174,8 @@
       "error": ""
     },
     "award-deep": {
-      "last_attempt": "2026-12-30T08:00:47+00:00",
-      "last_success": "2026-12-30T08:00:47+00:00",
+      "last_attempt": "2026-12-30T17:06:12+00:00",
+      "last_success": "2026-12-30T17:06:12+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
@@ -14209,5 +14234,5 @@
       "error": ""
     }
   },
-  "last_run": "2026-12-30T08:00:57+00:00"
+  "last_run": "2026-12-30T17:06:20+00:00"
 }
