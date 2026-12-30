@@ -1,8 +1,25 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T17:06:20+00:00",
-  "event_count": 448,
+  "generated_at": "2026-12-30T22:15:13+00:00",
+  "event_count": 449,
   "events": [
+    {
+      "id": "93e036b28f682272e74fa982",
+      "source_id": "news-oklahoma",
+      "source": "News search (Google News RSS)",
+      "category": "News leads",
+      "topic": "Oklahoma campus",
+      "observed_at": "2026-12-30T22:15:12+00:00",
+      "change_type": "Newly observed record",
+      "review": "Unreviewed source lead",
+      "snapshot_sha256": "22c3189932cc4966d713aacaf571c14e4fa47f46771f1780d1442d988ab8f7a5",
+      "title": "Utah moves 1 step closer to hosting nuclear energy campus in Tooele County - KSL News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbzBOaWVid0NFcEtYazRSYTRTMVk4NmJTOGFrejdHT2FCdnNtRG9tdFhYZG9KNVp1cFBUZnQzOU5udEk1ZjZGMU1Xa3pjV0k2emt1UEVhQXdzc2VKdkdMQ3JORFZmWnNvNEw1bS1aMDRYMEs1STdET0dXcnlnb2xzVUZTV3lWOXVqbDdCM1M1YjZXb0NtVWFWOGRnbXBvM1FOWHN1a1NNeUZwRlVsc3EzQw?oc=5",
+      "source_date": "2026-12-02",
+      "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+      "fields": {},
+      "publisher": "KSL News"
+    },
     {
       "id": "74d1c6b5c03dc4e8a65c6f25",
       "source_id": "news-projects",
@@ -5724,29 +5741,6 @@
         "closeDate": "06/12/2023"
       },
       "publisher": ""
-    },
-    {
-      "id": "08528bad7fe91123a2a74acf",
-      "source_id": "grants-nuclear",
-      "source": "Grants.gov",
-      "category": "Funding opportunities",
-      "topic": "Funding opportunities",
-      "observed_at": "2026-12-02T22:43:29+00:00",
-      "change_type": "Initial collection",
-      "review": "Unreviewed source lead",
-      "snapshot_sha256": "eaafee91234712e57c210a6fb2e7a51b910bca0211f473478f8377c6b3037618",
-      "title": "CATALYTIC APPLICATION TESTING FOR ACCELERATED LEARNING CHEMISTRIES VIA HIGH-THROUGHPUT EXPERIMENTATION AND MODELING EFFICIENTLY (CATALCHEM-E)",
-      "url": "https://www.grants.gov/search-results-detail/357123",
-      "source_date": "",
-      "detail": "Funding opportunity, not an award, obligation or payment.",
-      "fields": {
-        "number": "DE-FOA-0003505",
-        "agencyName": null,
-        "oppStatus": "archived",
-        "openDate": "11/14/2024",
-        "closeDate": "02/25/2026"
-      },
-      "publisher": ""
     }
   ],
   "sources": [
@@ -5756,8 +5750,8 @@
       "category": "Government documents",
       "topic": "Oklahoma campus",
       "minutes": 60,
-      "last_attempt": "2026-12-30T17:06:02+00:00",
-      "last_success": "2026-12-30T17:06:02+00:00",
+      "last_attempt": "2026-12-30T22:15:12+00:00",
+      "last_success": "2026-12-30T22:15:12+00:00",
       "status": "OK",
       "count": 31,
       "new": 0,
@@ -5801,13 +5795,13 @@
       "category": "News leads",
       "topic": "Oklahoma campus",
       "minutes": 30,
-      "last_attempt": "2026-12-30T17:06:02+00:00",
-      "last_success": "2026-12-30T17:06:02+00:00",
+      "last_attempt": "2026-12-30T22:15:12+00:00",
+      "last_success": "2026-12-30T22:15:12+00:00",
       "status": "OK",
-      "count": 57,
-      "new": 0,
+      "count": 58,
+      "new": 1,
       "changed": 0,
-      "snapshot_sha256": "e29aae2bc74abe977b2eef7b3224917ef2d7a67d60cc820bcf6b95566c42419c",
+      "snapshot_sha256": "22c3189932cc4966d713aacaf571c14e4fa47f46771f1780d1442d988ab8f7a5",
       "error": ""
     },
     {
@@ -5816,13 +5810,13 @@
       "category": "News leads",
       "topic": "Altus / local energy",
       "minutes": 30,
-      "last_attempt": "2026-12-30T17:06:02+00:00",
-      "last_success": "2026-12-30T17:06:02+00:00",
+      "last_attempt": "2026-12-30T22:15:12+00:00",
+      "last_success": "2026-12-30T22:15:12+00:00",
       "status": "OK",
       "count": 9,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "0b5ce9f3d56df6aa0aa7c33a65df0fbe878a59f27c92f323381cd05ca378ced4",
+      "snapshot_sha256": "0ed4e2f187e55bbefc8f8bb173cb31e851c9771c093af5687e04f59f1d6dee92",
       "error": ""
     },
     {
@@ -5831,13 +5825,13 @@
       "category": "News leads",
       "topic": "Historical and corporate follow-up",
       "minutes": 60,
-      "last_attempt": "2026-12-30T17:06:02+00:00",
-      "last_success": "2026-12-30T17:06:02+00:00",
+      "last_attempt": "2026-12-30T22:15:13+00:00",
+      "last_success": "2026-12-30T22:15:13+00:00",
       "status": "OK",
       "count": 26,
       "new": 0,
-      "changed": 1,
-      "snapshot_sha256": "d25dac3acc09af3d39531167a5a54cd3022d0ef6e852930e5bbb2315beba82a8",
+      "changed": 0,
+      "snapshot_sha256": "3cc987feb43466d8fb8c69becebc77cdecf40639b928eb7fc31a3139e3c50248",
       "error": ""
     },
     {
@@ -5846,7 +5840,7 @@
       "category": "Corporate filings",
       "topic": "Oklo",
       "minutes": 60,
-      "last_attempt": "2026-12-30T17:06:03+00:00",
+      "last_attempt": "2026-12-30T22:15:13+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
@@ -5856,7 +5850,7 @@
       "category": "Corporate filings",
       "topic": "Deep Isolation",
       "minutes": 60,
-      "last_attempt": "2026-12-30T17:06:03+00:00",
+      "last_attempt": "2026-12-30T22:15:13+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
@@ -5866,7 +5860,7 @@
       "category": "Corporate filings",
       "topic": "NuScale",
       "minutes": 60,
-      "last_attempt": "2026-12-30T17:06:03+00:00",
+      "last_attempt": "2026-12-30T22:15:13+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
