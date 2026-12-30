@@ -4906,17 +4906,17 @@
       "last_changed": "2026-12-16T11:56:54+00:00"
     },
     "news-projects|CBMie0FVX3lxTFBoVFN3U0sycEU3aGRQbGhLRDJiaTcwalIzN1VhQVVhVHo0S1dRU25TemdpX2czN0xVaHcwYV9XcHFWQXJFLVlYbHJLWmxHUWpMZy1LVUNOdHlQLXVKaUs0cTF3RTU4WWY0SGpIeHVtZURfU2J5akRla2ttTQ": {
-      "fingerprint": "42f8a4e1667208eb9825574bdfab4ef2545a061d9202f9fda7606e1f7e05b956",
+      "fingerprint": "437ebe1d081014bfac60646ee0e308d6d2a174cc853e144b91bf4a2d9313ecfd",
       "record": {
         "key": "CBMie0FVX3lxTFBoVFN3U0sycEU3aGRQbGhLRDJiaTcwalIzN1VhQVVhVHo0S1dRU25TemdpX2czN0xVaHcwYV9XcHFWQXJFLVlYbHJLWmxHUWpMZy1LVUNOdHlQLXVKaUs0cTF3RTU4WWY0SGpIeHVtZURfU2J5akRla2ttTQ",
         "title": "NextEra Energy and Dominion Energy agree to end V.C. Summer nuclear surcharge early for South Carolina residential customers as part of $499 million settlement - Energies Media",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoVFN3U0sycEU3aGRQbGhLRDJiaTcwalIzN1VhQVVhVHo0S1dRU25TemdpX2czN0xVaHcwYV9XcHFWQXJFLVlYbHJLWmxHUWpMZy1LVUNOdHlQLXVKaUs0cTF3RTU4WWY0SGpIeHVtZURfU2J5akRla2ttTQ?oc=5",
-        "source_date": "2026-12-15",
+        "source_date": "2026-12-14",
         "detail": "News search result. Open the attributed publisher; report is not independently verified.",
         "fields": {},
         "publisher": "Energies Media"
       },
-      "last_changed": "2026-12-16T11:56:54+00:00"
+      "last_changed": "2026-12-30T08:00:25+00:00"
     },
     "news-projects|CBMiqgFBVV95cUxPbzlJY1ktR0dJWHVjT29aRzIzTmprYk53dGhGZ1R3b1BPckNEM1FIajZMWmRGVWVzYURCaWI0MEJIQjlfbGRxaDhGUmpFVmw4VGttOUY0N2V5MnU3UnpiQVBsREF5UjVCUkNwUjZHR3BRdkFsMlhHSGxmSHhDYmV1Y0NHT0lCSzk3MWVXZWIyUWJ0V2t6SFJFRzEwTVhBaXdmSmYzR1JlYXo2QQ": {
       "fingerprint": "536f5953c297660ecf72d362eca01edd5e27261f0fa14a3a7a42f8a3939c8089",
@@ -5571,6 +5571,19 @@
         "publisher": "KFOR"
       },
       "last_changed": "2026-12-30T00:50:44+00:00"
+    },
+    "news-oklahoma|CBMirwFBVV95cUxOWC1UWEZnZ0dhQjNlZUp6dGRSSDNCNndIZGo5c2tvakt2a0Z6ZWI4UmJEN3d1V1lKdHZ4Y1pxOElmcF83eE02ZE5FNTU3YXNjT3R3dXdXQko4OFBtQkR6Y2FHNFFpazFmb0pJTVJpaDdnbVFaTERtSXM5MkFqakJlSDZYc21rUV9IMkRURVpqdVg3dk94dGtfMUlFUzhiMy1ndWhzcnBpNGhHZDcxQTJJ": {
+      "fingerprint": "3c824aee4f55ecc49455e85630620b621aa027640665af4bb546c948dff48542",
+      "record": {
+        "key": "CBMirwFBVV95cUxOWC1UWEZnZ0dhQjNlZUp6dGRSSDNCNndIZGo5c2tvakt2a0Z6ZWI4UmJEN3d1V1lKdHZ4Y1pxOElmcF83eE02ZE5FNTU3YXNjT3R3dXdXQko4OFBtQkR6Y2FHNFFpazFmb0pJTVJpaDdnbVFaTERtSXM5MkFqakJlSDZYc21rUV9IMkRURVpqdVg3dk94dGtfMUlFUzhiMy1ndWhzcnBpNGhHZDcxQTJJ",
+        "title": "DOE chooses three states for the Nuclear Lifecycle Campus program - ExchangeMonitor",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWC1UWEZnZ0dhQjNlZUp6dGRSSDNCNndIZGo5c2tvakt2a0Z6ZWI4UmJEN3d1V1lKdHZ4Y1pxOElmcF83eE02ZE5FNTU3YXNjT3R3dXdXQko4OFBtQkR6Y2FHNFFpazFmb0pJTVJpaDdnbVFaTERtSXM5MkFqakJlSDZYc21rUV9IMkRURVpqdVg3dk94dGtfMUlFUzhiMy1ndWhzcnBpNGhHZDcxQTJJ?oc=5",
+        "source_date": "2026-12-02",
+        "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+        "fields": {},
+        "publisher": "ExchangeMonitor"
+      },
+      "last_changed": "2026-12-30T08:00:25+00:00"
     }
   },
   "events": [
@@ -13995,12 +14008,54 @@
         "detail": "News search result. Open the attributed publisher; report is not independently verified.",
         "publisher": "KECO 96.5FM"
       }
+    },
+    {
+      "id": "5b658f72128c0d59224ad5dc",
+      "source_id": "news-oklahoma",
+      "source": "News search (Google News RSS)",
+      "category": "News leads",
+      "topic": "Oklahoma campus",
+      "observed_at": "2026-12-30T08:00:25+00:00",
+      "change_type": "Newly observed record",
+      "review": "Unreviewed source lead",
+      "snapshot_sha256": "c575643e47c6980dd42b3a70d00853e68058719e4c0827deed6206b49bf538b5",
+      "title": "DOE chooses three states for the Nuclear Lifecycle Campus program - ExchangeMonitor",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWC1UWEZnZ0dhQjNlZUp6dGRSSDNCNndIZGo5c2tvakt2a0Z6ZWI4UmJEN3d1V1lKdHZ4Y1pxOElmcF83eE02ZE5FNTU3YXNjT3R3dXdXQko4OFBtQkR6Y2FHNFFpazFmb0pJTVJpaDdnbVFaTERtSXM5MkFqakJlSDZYc21rUV9IMkRURVpqdVg3dk94dGtfMUlFUzhiMy1ndWhzcnBpNGhHZDcxQTJJ?oc=5",
+      "source_date": "2026-12-02",
+      "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+      "fields": {},
+      "publisher": "ExchangeMonitor"
+    },
+    {
+      "id": "2ac6e997735d836783b2a26f",
+      "source_id": "news-projects",
+      "source": "News search (Google News RSS)",
+      "category": "News leads",
+      "topic": "Historical and corporate follow-up",
+      "observed_at": "2026-12-30T08:00:25+00:00",
+      "change_type": "Changed metadata / bytes",
+      "review": "Unreviewed source lead",
+      "snapshot_sha256": "d6a6b64c6bf57ef0ee7e7967cd96d7246fe86a845c7f916ec91b6a3a26d0d6ac",
+      "title": "NextEra Energy and Dominion Energy agree to end V.C. Summer nuclear surcharge early for South Carolina residential customers as part of $499 million settlement - Energies Media",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoVFN3U0sycEU3aGRQbGhLRDJiaTcwalIzN1VhQVVhVHo0S1dRU25TemdpX2czN0xVaHcwYV9XcHFWQXJFLVlYbHJLWmxHUWpMZy1LVUNOdHlQLXVKaUs0cTF3RTU4WWY0SGpIeHVtZURfU2J5akRla2ttTQ?oc=5",
+      "source_date": "2026-12-14",
+      "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+      "fields": {},
+      "publisher": "Energies Media",
+      "previous": {
+        "title": "NextEra Energy and Dominion Energy agree to end V.C. Summer nuclear surcharge early for South Carolina residential customers as part of $499 million settlement - Energies Media",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoVFN3U0sycEU3aGRQbGhLRDJiaTcwalIzN1VhQVVhVHo0S1dRU25TemdpX2czN0xVaHcwYV9XcHFWQXJFLVlYbHJLWmxHUWpMZy1LVUNOdHlQLXVKaUs0cTF3RTU4WWY0SGpIeHVtZURfU2J5akRla2ttTQ?oc=5",
+        "source_date": "2026-12-15",
+        "fields": {},
+        "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+        "publisher": "Energies Media"
+      }
     }
   ],
   "sources": {
     "oklahoma-record": {
-      "last_attempt": "2026-12-30T00:50:44+00:00",
-      "last_success": "2026-12-30T00:50:44+00:00",
+      "last_attempt": "2026-12-30T08:00:25+00:00",
+      "last_success": "2026-12-30T08:00:25+00:00",
       "status": "OK",
       "count": 31,
       "new": 0,
@@ -14029,78 +14084,78 @@
       "error": ""
     },
     "news-oklahoma": {
-      "last_attempt": "2026-12-30T00:50:44+00:00",
-      "last_success": "2026-12-30T00:50:44+00:00",
+      "last_attempt": "2026-12-30T08:00:25+00:00",
+      "last_success": "2026-12-30T08:00:25+00:00",
       "status": "OK",
-      "count": 58,
+      "count": 57,
       "new": 1,
-      "changed": 2,
-      "snapshot_sha256": "1f5e1b9b0c81444f04dd51c4d4ed5deeb1d17b7f86701406ce5efbd0aabb95cd",
+      "changed": 0,
+      "snapshot_sha256": "c575643e47c6980dd42b3a70d00853e68058719e4c0827deed6206b49bf538b5",
       "error": ""
     },
     "news-altus": {
-      "last_attempt": "2026-12-30T00:50:45+00:00",
-      "last_success": "2026-12-30T00:50:45+00:00",
+      "last_attempt": "2026-12-30T08:00:25+00:00",
+      "last_success": "2026-12-30T08:00:25+00:00",
       "status": "OK",
-      "count": 8,
+      "count": 9,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "187ca72adeafe4c4b86787d5e8a8afcf056786f1f237d8bbce25c58f67c9e4b8",
+      "snapshot_sha256": "52be4b3c24ce31049fc5084f72f5e073383fbf233f21ea9d6c40b50b920da357",
       "error": ""
     },
     "news-projects": {
-      "last_attempt": "2026-12-30T00:50:45+00:00",
-      "last_success": "2026-12-30T00:50:45+00:00",
+      "last_attempt": "2026-12-30T08:00:25+00:00",
+      "last_success": "2026-12-30T08:00:25+00:00",
       "status": "OK",
-      "count": 25,
+      "count": 26,
       "new": 0,
-      "changed": 0,
-      "snapshot_sha256": "65a83b64708206ba3c332e9a934b04816915914957716ca7a582733f25b5f82b",
+      "changed": 1,
+      "snapshot_sha256": "d6a6b64c6bf57ef0ee7e7967cd96d7246fe86a845c7f916ec91b6a3a26d0d6ac",
       "error": ""
     },
     "sec-oklo": {
-      "last_attempt": "2026-12-30T00:50:45+00:00",
+      "last_attempt": "2026-12-30T08:00:26+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-deep-isolation": {
-      "last_attempt": "2026-12-30T00:50:46+00:00",
+      "last_attempt": "2026-12-30T08:00:26+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-nuscale": {
-      "last_attempt": "2026-12-30T00:50:46+00:00",
+      "last_attempt": "2026-12-30T08:00:26+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "award-altus": {
-      "last_attempt": "2026-12-29T19:14:23+00:00",
-      "last_success": "2026-12-29T19:14:23+00:00",
+      "last_attempt": "2026-12-30T08:00:26+00:00",
+      "last_success": "2026-12-30T08:00:26+00:00",
       "status": "OK",
       "count": 2,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "9462667c71a46a2bdc1ec16ea19420c3eabf38961d0642dc99122eab43e24e45",
+      "snapshot_sha256": "36047714459a99e188242bb85c42c3d4375d0756dc998b73425c1ec0e949cf91",
       "error": ""
     },
     "award-oklo": {
-      "last_attempt": "2026-12-29T19:14:29+00:00",
-      "last_success": "2026-12-29T19:14:29+00:00",
+      "last_attempt": "2026-12-30T08:00:34+00:00",
+      "last_success": "2026-12-30T08:00:34+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "1219165f9ca5605027b35cf4e9bcca9a5e1b42cef7ed9536a7af44164d545347",
+      "snapshot_sha256": "77b2e1e17e38531442c6563fa5d84d981cb5564107eb7b31e40272d564bfe824",
       "error": ""
     },
     "award-deep": {
-      "last_attempt": "2026-12-29T19:14:38+00:00",
-      "last_success": "2026-12-29T19:14:38+00:00",
+      "last_attempt": "2026-12-30T08:00:47+00:00",
+      "last_success": "2026-12-30T08:00:47+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "aab1c8beec51ad6bf7f15e51d5b66343b5b74e5a90db2b1e3685c1bb6ba3991d",
+      "snapshot_sha256": "6d963805aaae039fa5a3f851e7eb7737e36258b3c5f02ba3b4175a267ba9d58a",
       "error": ""
     },
     "register-campus": {
@@ -14154,5 +14209,5 @@
       "error": ""
     }
   },
-  "last_run": "2026-12-30T00:50:57+00:00"
+  "last_run": "2026-12-30T08:00:57+00:00"
 }
