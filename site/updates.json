@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-01T16:56:57+00:00",
+  "generated_at": "2027-01-01T22:48:04+00:00",
   "event_count": 460,
   "events": [
     {
@@ -5700,8 +5700,8 @@
       "category": "Government documents",
       "topic": "Oklahoma campus",
       "minutes": 60,
-      "last_attempt": "2027-01-01T16:56:53+00:00",
-      "last_success": "2027-01-01T16:56:53+00:00",
+      "last_attempt": "2027-01-01T22:48:03+00:00",
+      "last_success": "2027-01-01T22:48:03+00:00",
       "status": "OK",
       "count": 31,
       "new": 0,
@@ -5745,13 +5745,13 @@
       "category": "News leads",
       "topic": "Oklahoma campus",
       "minutes": 30,
-      "last_attempt": "2027-01-01T16:56:53+00:00",
-      "last_success": "2027-01-01T16:56:53+00:00",
+      "last_attempt": "2027-01-01T22:48:03+00:00",
+      "last_success": "2027-01-01T22:48:03+00:00",
       "status": "OK",
-      "count": 31,
+      "count": 30,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "f7a948a0d470b97f389fa0044db2703f608c0c1abe7a25fd66de3d2508d6f38d",
+      "snapshot_sha256": "079c7246d30f7d58c5c8e2f78df369f744dba33748c07be390d36824344f9439",
       "error": ""
     },
     {
@@ -5760,13 +5760,13 @@
       "category": "News leads",
       "topic": "Altus / local energy",
       "minutes": 30,
-      "last_attempt": "2027-01-01T16:56:54+00:00",
-      "last_success": "2027-01-01T16:56:54+00:00",
+      "last_attempt": "2027-01-01T22:48:03+00:00",
+      "last_success": "2027-01-01T22:48:03+00:00",
       "status": "OK",
       "count": 10,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "914e3bcd9674bab0b22ade711db61fe6498a14fdde3d5e99361ac24e913a60ac",
+      "snapshot_sha256": "97a2675946a5ef7470670d459db0a832e74518e83ec79a5907bbda7b3114e762",
       "error": ""
     },
     {
@@ -5775,13 +5775,13 @@
       "category": "News leads",
       "topic": "Historical and corporate follow-up",
       "minutes": 60,
-      "last_attempt": "2027-01-01T16:56:54+00:00",
-      "last_success": "2027-01-01T16:56:54+00:00",
+      "last_attempt": "2027-01-01T22:48:03+00:00",
+      "last_success": "2027-01-01T22:48:03+00:00",
       "status": "OK",
-      "count": 28,
+      "count": 27,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "79197060c2494f9f7c0e5a11f095fe018ee07e6095eadb41b02b86dbe0df2952",
+      "snapshot_sha256": "cc1603981f4d82979a2aa2767a27d0e6b3e4daca426017d0ff696a0c5b954c8b",
       "error": ""
     },
     {
@@ -5790,7 +5790,7 @@
       "category": "Corporate filings",
       "topic": "Oklo",
       "minutes": 60,
-      "last_attempt": "2027-01-01T16:56:54+00:00",
+      "last_attempt": "2027-01-01T22:48:04+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
@@ -5800,7 +5800,7 @@
       "category": "Corporate filings",
       "topic": "Deep Isolation",
       "minutes": 60,
-      "last_attempt": "2027-01-01T16:56:55+00:00",
+      "last_attempt": "2027-01-01T22:48:04+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
@@ -5810,7 +5810,7 @@
       "category": "Corporate filings",
       "topic": "NuScale",
       "minutes": 60,
-      "last_attempt": "2027-01-01T16:56:55+00:00",
+      "last_attempt": "2027-01-01T22:48:04+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
