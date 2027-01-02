@@ -3593,17 +3593,17 @@
       "last_changed": "2026-12-06T01:16:39+00:00"
     },
     "news-oklahoma|CBMiowFBVV95cUxQdXlBdTRUcVRGT0Y0b2R3YzR0MEd3c3RRUDNBa2FCU0x3YTl6WFBoUEFJc1NGY2w2VTdmTC1fQUNjQ1F4bTQ5SF9zMmhNS1I1OWRsRHlLM1dvakppU3g4bEJBUFMtMWZHTmJpQ1hycFZHMlZJOFc0QnI4aDZPWkZaOXhJU3AzbVVnQUt1SHA2UUpGaV9LVVdpOXg3YmVBWW1wdkNZ": {
-      "fingerprint": "2a9ef43cc2ce30708508f343aa0edbdf44f53862045521a85a33b3029e7f99de",
+      "fingerprint": "acb466940acee725874bd8f9b05e7f1ad27e15c05a69d1510faa41849a42f609",
       "record": {
         "key": "CBMiowFBVV95cUxQdXlBdTRUcVRGT0Y0b2R3YzR0MEd3c3RRUDNBa2FCU0x3YTl6WFBoUEFJc1NGY2w2VTdmTC1fQUNjQ1F4bTQ5SF9zMmhNS1I1OWRsRHlLM1dvakppU3g4bEJBUFMtMWZHTmJpQ1hycFZHMlZJOFc0QnI4aDZPWkZaOXhJU3AzbVVnQUt1SHA2UUpGaV9LVVdpOXg3YmVBWW1wdkNZ",
         "title": "Nuclear campus proponents work to get Oklahomans OK with waste storage plan - Tulsa World",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdXlBdTRUcVRGT0Y0b2R3YzR0MEd3c3RRUDNBa2FCU0x3YTl6WFBoUEFJc1NGY2w2VTdmTC1fQUNjQ1F4bTQ5SF9zMmhNS1I1OWRsRHlLM1dvakppU3g4bEJBUFMtMWZHTmJpQ1hycFZHMlZJOFc0QnI4aDZPWkZaOXhJU3AzbVVnQUt1SHA2UUpGaV9LVVdpOXg3YmVBWW1wdkNZ?oc=5",
-        "source_date": "2026-12-05",
+        "source_date": "2026-12-22",
         "detail": "News search result. Open the attributed publisher; report is not independently verified.",
         "fields": {},
         "publisher": "Tulsa World"
       },
-      "last_changed": "2026-12-06T08:59:04+00:00"
+      "last_changed": "2027-01-02T17:27:29+00:00"
     },
     "news-oklahoma|CBMiywFBVV95cUxOSVlDamMwU29SZlJmTVFFRlo1QVJzaldUZDNtbnV2MGd1SkRUdXMwekk3bzd3Uk9BLVZXdlJNR2FxZWRDNDlwT05kc2pzMlJubzFiOWNKMXhYc0ZKaVBIQnZJbE45MnNtUlZ2Vi1rdU85QVFpWllyT1Q2cUJTNFh1NDc2V1FpdFFHVEx6SXZueTZMdl9WbUVmaWs1Vm5UNkNIMUVlWjlKOFg0VU9fSVpsVnAzM3FwRkVmb2FacE9udW1vUkk4QTFyb0xlbw": {
       "fingerprint": "6f294298e9c1d6b2e32bc6f719c26d29085fd79f9f193a6ad03a737c77be8ab1",
@@ -14515,12 +14515,37 @@
       "detail": "News search result. Open the attributed publisher; report is not independently verified.",
       "fields": {},
       "publisher": "KOCO"
+    },
+    {
+      "id": "c024a92e80ac8d697bf67b6c",
+      "source_id": "news-oklahoma",
+      "source": "News search (Google News RSS)",
+      "category": "News leads",
+      "topic": "Oklahoma campus",
+      "observed_at": "2027-01-02T17:27:29+00:00",
+      "change_type": "Changed metadata / bytes",
+      "review": "Unreviewed source lead",
+      "snapshot_sha256": "70465e8e0c6ecc0afe09870ca22b41bfc68b7cb04094d84ef04dc71565e3d79a",
+      "title": "Nuclear campus proponents work to get Oklahomans OK with waste storage plan - Tulsa World",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdXlBdTRUcVRGT0Y0b2R3YzR0MEd3c3RRUDNBa2FCU0x3YTl6WFBoUEFJc1NGY2w2VTdmTC1fQUNjQ1F4bTQ5SF9zMmhNS1I1OWRsRHlLM1dvakppU3g4bEJBUFMtMWZHTmJpQ1hycFZHMlZJOFc0QnI4aDZPWkZaOXhJU3AzbVVnQUt1SHA2UUpGaV9LVVdpOXg3YmVBWW1wdkNZ?oc=5",
+      "source_date": "2026-12-22",
+      "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+      "fields": {},
+      "publisher": "Tulsa World",
+      "previous": {
+        "title": "Nuclear campus proponents work to get Oklahomans OK with waste storage plan - Tulsa World",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdXlBdTRUcVRGT0Y0b2R3YzR0MEd3c3RRUDNBa2FCU0x3YTl6WFBoUEFJc1NGY2w2VTdmTC1fQUNjQ1F4bTQ5SF9zMmhNS1I1OWRsRHlLM1dvakppU3g4bEJBUFMtMWZHTmJpQ1hycFZHMlZJOFc0QnI4aDZPWkZaOXhJU3AzbVVnQUt1SHA2UUpGaV9LVVdpOXg3YmVBWW1wdkNZ?oc=5",
+        "source_date": "2026-12-05",
+        "fields": {},
+        "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+        "publisher": "Tulsa World"
+      }
     }
   ],
   "sources": {
     "oklahoma-record": {
-      "last_attempt": "2027-01-02T10:54:59+00:00",
-      "last_success": "2027-01-02T10:54:59+00:00",
+      "last_attempt": "2027-01-02T17:27:29+00:00",
+      "last_success": "2027-01-02T17:27:29+00:00",
       "status": "OK",
       "count": 31,
       "new": 0,
@@ -14549,53 +14574,53 @@
       "error": ""
     },
     "news-oklahoma": {
-      "last_attempt": "2027-01-02T10:55:01+00:00",
-      "last_success": "2027-01-02T10:55:01+00:00",
+      "last_attempt": "2027-01-02T17:27:29+00:00",
+      "last_success": "2027-01-02T17:27:29+00:00",
       "status": "OK",
-      "count": 27,
-      "new": 1,
-      "changed": 0,
-      "snapshot_sha256": "0bf157f52a88c9e387f43f86d883875a9c4669477942fb554e2cb11f604e7352",
+      "count": 29,
+      "new": 0,
+      "changed": 1,
+      "snapshot_sha256": "70465e8e0c6ecc0afe09870ca22b41bfc68b7cb04094d84ef04dc71565e3d79a",
       "error": ""
     },
     "news-altus": {
-      "last_attempt": "2027-01-02T10:55:01+00:00",
-      "last_success": "2027-01-02T10:55:01+00:00",
+      "last_attempt": "2027-01-02T17:27:29+00:00",
+      "last_success": "2027-01-02T17:27:29+00:00",
       "status": "OK",
       "count": 10,
-      "new": 1,
+      "new": 0,
       "changed": 0,
-      "snapshot_sha256": "6d1e275f400f3e5780fd2029195a5f535976a1f2731b72a528ca1720b253288b",
+      "snapshot_sha256": "78211e318f5b2475991d53a9a9db43385966fb88105c7f7b2c5a973658873644",
       "error": ""
     },
     "news-projects": {
-      "last_attempt": "2027-01-02T10:55:01+00:00",
-      "last_success": "2027-01-02T10:55:01+00:00",
+      "last_attempt": "2027-01-02T17:27:29+00:00",
+      "last_success": "2027-01-02T17:27:29+00:00",
       "status": "OK",
-      "count": 26,
+      "count": 27,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "5e557b0d4ae3b380fa48a582be411a6abc3d96aa41de5ac42fd10ee44746cb4b",
+      "snapshot_sha256": "2c9ac4da1223eac386dc1c4073fd2649be1a2e5e4033ece5c1db2f1b4bc88fe0",
       "error": ""
     },
     "sec-oklo": {
-      "last_attempt": "2027-01-02T10:55:01+00:00",
+      "last_attempt": "2027-01-02T17:27:30+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-deep-isolation": {
-      "last_attempt": "2027-01-02T10:55:01+00:00",
+      "last_attempt": "2027-01-02T17:27:30+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-nuscale": {
-      "last_attempt": "2027-01-02T10:55:01+00:00",
+      "last_attempt": "2027-01-02T17:27:30+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "award-altus": {
-      "last_attempt": "2027-01-02T10:55:01+00:00",
-      "last_success": "2027-01-02T10:55:01+00:00",
+      "last_attempt": "2027-01-02T17:27:30+00:00",
+      "last_success": "2027-01-02T17:27:30+00:00",
       "status": "OK",
       "count": 2,
       "new": 0,
@@ -14604,8 +14629,8 @@
       "error": ""
     },
     "award-oklo": {
-      "last_attempt": "2027-01-02T10:55:03+00:00",
-      "last_success": "2027-01-02T10:55:03+00:00",
+      "last_attempt": "2027-01-02T17:27:31+00:00",
+      "last_success": "2027-01-02T17:27:31+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
@@ -14614,8 +14639,8 @@
       "error": ""
     },
     "award-deep": {
-      "last_attempt": "2027-01-02T10:55:04+00:00",
-      "last_success": "2027-01-02T10:55:04+00:00",
+      "last_attempt": "2027-01-02T17:27:33+00:00",
+      "last_success": "2027-01-02T17:27:33+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
@@ -14674,5 +14699,5 @@
       "error": ""
     }
   },
-  "last_run": "2027-01-02T10:55:19+00:00"
+  "last_run": "2027-01-02T17:27:34+00:00"
 }
