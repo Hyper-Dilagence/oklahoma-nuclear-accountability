@@ -5714,6 +5714,19 @@
         "publisher": "Hoodline"
       },
       "last_changed": "2027-01-01T08:32:35+00:00"
+    },
+    "news-oklahoma|CBMivgFBVV95cUxNVGRsZThXT1IzaEZFZ3FrNzNKYldrcFlPdmxUT0pWdUM1bUtNYzdhQlF5NFdPOG05RlNBaFZPUTRjVFJ6dUFIWkpOVU9aRjRUZDQ5UjlJNzNYZzc3Q1dTdzhCU1JSNVZybGVUVmRyTXg2Sm5xMzZXVGVick9xdG5xTDVLSDV5aHQ1R2lzMGd4cmFMcjdkU01BT29xZjEwYWpVM2l5bEltYnlMZ1JURDhLYW4tOFc5SHV6Mks0VlBR": {
+      "fingerprint": "726ff114ba2c84626d698c2915675ab369cf58b20b554382bdceba9ff84d013b",
+      "record": {
+        "key": "CBMivgFBVV95cUxNVGRsZThXT1IzaEZFZ3FrNzNKYldrcFlPdmxUT0pWdUM1bUtNYzdhQlF5NFdPOG05RlNBaFZPUTRjVFJ6dUFIWkpOVU9aRjRUZDQ5UjlJNzNYZzc3Q1dTdzhCU1JSNVZybGVUVmRyTXg2Sm5xMzZXVGVick9xdG5xTDVLSDV5aHQ1R2lzMGd4cmFMcjdkU01BT29xZjEwYWpVM2l5bEltYnlMZ1JURDhLYW4tOFc5SHV6Mks0VlBR",
+        "title": "Senator Burns Celebrates Oklahoma Chosen for Nuclear Innovation Campus - Oklahoma Farm Report",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVGRsZThXT1IzaEZFZ3FrNzNKYldrcFlPdmxUT0pWdUM1bUtNYzdhQlF5NFdPOG05RlNBaFZPUTRjVFJ6dUFIWkpOVU9aRjRUZDQ5UjlJNzNYZzc3Q1dTdzhCU1JSNVZybGVUVmRyTXg2Sm5xMzZXVGVick9xdG5xTDVLSDV5aHQ1R2lzMGd4cmFMcjdkU01BT29xZjEwYWpVM2l5bEltYnlMZ1JURDhLYW4tOFc5SHV6Mks0VlBR?oc=5",
+        "source_date": "2027-01-01",
+        "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+        "fields": {},
+        "publisher": "Oklahoma Farm Report"
+      },
+      "last_changed": "2027-01-02T03:32:59+00:00"
     }
   },
   "events": [
@@ -14425,12 +14438,29 @@
       "detail": "News search result. Open the attributed publisher; report is not independently verified.",
       "fields": {},
       "publisher": "Hoodline"
+    },
+    {
+      "id": "4f84e1b697954fd0bf684a78",
+      "source_id": "news-oklahoma",
+      "source": "News search (Google News RSS)",
+      "category": "News leads",
+      "topic": "Oklahoma campus",
+      "observed_at": "2027-01-02T03:32:59+00:00",
+      "change_type": "Newly observed record",
+      "review": "Unreviewed source lead",
+      "snapshot_sha256": "f7cb5bef17ecec01a50686189902d5fc3386fe0fd772a78adc3bb1ddaa5962c7",
+      "title": "Senator Burns Celebrates Oklahoma Chosen for Nuclear Innovation Campus - Oklahoma Farm Report",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVGRsZThXT1IzaEZFZ3FrNzNKYldrcFlPdmxUT0pWdUM1bUtNYzdhQlF5NFdPOG05RlNBaFZPUTRjVFJ6dUFIWkpOVU9aRjRUZDQ5UjlJNzNYZzc3Q1dTdzhCU1JSNVZybGVUVmRyTXg2Sm5xMzZXVGVick9xdG5xTDVLSDV5aHQ1R2lzMGd4cmFMcjdkU01BT29xZjEwYWpVM2l5bEltYnlMZ1JURDhLYW4tOFc5SHV6Mks0VlBR?oc=5",
+      "source_date": "2027-01-01",
+      "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+      "fields": {},
+      "publisher": "Oklahoma Farm Report"
     }
   ],
   "sources": {
     "oklahoma-record": {
-      "last_attempt": "2027-01-01T22:48:03+00:00",
-      "last_success": "2027-01-01T22:48:03+00:00",
+      "last_attempt": "2027-01-02T03:32:59+00:00",
+      "last_success": "2027-01-02T03:32:59+00:00",
       "status": "OK",
       "count": 31,
       "new": 0,
@@ -14459,78 +14489,78 @@
       "error": ""
     },
     "news-oklahoma": {
-      "last_attempt": "2027-01-01T22:48:03+00:00",
-      "last_success": "2027-01-01T22:48:03+00:00",
+      "last_attempt": "2027-01-02T03:32:59+00:00",
+      "last_success": "2027-01-02T03:32:59+00:00",
       "status": "OK",
-      "count": 30,
-      "new": 0,
+      "count": 31,
+      "new": 1,
       "changed": 0,
-      "snapshot_sha256": "079c7246d30f7d58c5c8e2f78df369f744dba33748c07be390d36824344f9439",
+      "snapshot_sha256": "f7cb5bef17ecec01a50686189902d5fc3386fe0fd772a78adc3bb1ddaa5962c7",
       "error": ""
     },
     "news-altus": {
-      "last_attempt": "2027-01-01T22:48:03+00:00",
-      "last_success": "2027-01-01T22:48:03+00:00",
+      "last_attempt": "2027-01-02T03:33:00+00:00",
+      "last_success": "2027-01-02T03:33:00+00:00",
       "status": "OK",
       "count": 10,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "97a2675946a5ef7470670d459db0a832e74518e83ec79a5907bbda7b3114e762",
+      "snapshot_sha256": "fc324d678d616cc80124fbcccdd6c327ed93dfa3721efc06f4e974d29593b75d",
       "error": ""
     },
     "news-projects": {
-      "last_attempt": "2027-01-01T22:48:03+00:00",
-      "last_success": "2027-01-01T22:48:03+00:00",
+      "last_attempt": "2027-01-02T03:33:00+00:00",
+      "last_success": "2027-01-02T03:33:00+00:00",
       "status": "OK",
       "count": 27,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "cc1603981f4d82979a2aa2767a27d0e6b3e4daca426017d0ff696a0c5b954c8b",
+      "snapshot_sha256": "8733ae24fd931933c36b6b3b0e41f4479d90228f8146403d12600a541ec4b15d",
       "error": ""
     },
     "sec-oklo": {
-      "last_attempt": "2027-01-01T22:48:04+00:00",
+      "last_attempt": "2027-01-02T03:33:00+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-deep-isolation": {
-      "last_attempt": "2027-01-01T22:48:04+00:00",
+      "last_attempt": "2027-01-02T03:33:00+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-nuscale": {
-      "last_attempt": "2027-01-01T22:48:04+00:00",
+      "last_attempt": "2027-01-02T03:33:00+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "award-altus": {
-      "last_attempt": "2027-01-01T16:56:55+00:00",
-      "last_success": "2027-01-01T16:56:55+00:00",
+      "last_attempt": "2027-01-02T03:33:00+00:00",
+      "last_success": "2027-01-02T03:33:00+00:00",
       "status": "OK",
       "count": 2,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "267b9bd1812c1812eedbffd8e2b5bf9147b9a6d15fd36c21a21c7b98bdae3f89",
+      "snapshot_sha256": "a529e90bd55f608624e457f476aa3c402aa959436159501f7d8f3fcc48f375cf",
       "error": ""
     },
     "award-oklo": {
-      "last_attempt": "2027-01-01T16:56:55+00:00",
-      "last_success": "2027-01-01T16:56:55+00:00",
+      "last_attempt": "2027-01-02T03:33:02+00:00",
+      "last_success": "2027-01-02T03:33:02+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "a9c5940fe53db7087d6bbef1a016b971150b770e6434c48ebc7e7612979edd60",
+      "snapshot_sha256": "66bc31f424e869177996b9c7baf66ccab6761a22f6845420a2249b94004ebdbe",
       "error": ""
     },
     "award-deep": {
-      "last_attempt": "2027-01-01T16:56:57+00:00",
-      "last_success": "2027-01-01T16:56:57+00:00",
+      "last_attempt": "2027-01-02T03:33:04+00:00",
+      "last_success": "2027-01-02T03:33:04+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "982f65b0b9ac0fca038f68403dba37351cd2a5b7ff0fc72662131344ab660a53",
+      "snapshot_sha256": "54b1e55c3dbfef62c12ff7175edfa966b901883ec6247440468db8539fabd5b9",
       "error": ""
     },
     "register-campus": {
@@ -14584,5 +14614,5 @@
       "error": ""
     }
   },
-  "last_run": "2027-01-01T22:48:04+00:00"
+  "last_run": "2027-01-02T03:33:04+00:00"
 }
