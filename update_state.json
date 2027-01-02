@@ -5727,6 +5727,32 @@
         "publisher": "Oklahoma Farm Report"
       },
       "last_changed": "2027-01-02T03:32:59+00:00"
+    },
+    "news-oklahoma|CBMifkFVX3lxTE9icFJBZUpGcUwyc21kY0trOUFidE9hNWRlM2ZTQ2h0aXhaUUNUalh6cGtsT3hHRVJjVl9odnRQVHVNOTBwUUdHSjBhcnBaZF9fUnRwakl1bjVnNndQZ0tERHhZRnp2d214VEswMDZQdWtmRGtGUm9mRDZ4eGVtZw": {
+      "fingerprint": "3bf97acc39ac9eafc9a00aa755ac4f744875f02f122a2324200c5d3aca3626e6",
+      "record": {
+        "key": "CBMifkFVX3lxTE9icFJBZUpGcUwyc21kY0trOUFidE9hNWRlM2ZTQ2h0aXhaUUNUalh6cGtsT3hHRVJjVl9odnRQVHVNOTBwUUdHSjBhcnBaZF9fUnRwakl1bjVnNndQZ0tERHhZRnp2d214VEswMDZQdWtmRGtGUm9mRDZ4eGVtZw",
+        "title": "DOE selects three nuclear campus states - Nuclear Engineering International",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9icFJBZUpGcUwyc21kY0trOUFidE9hNWRlM2ZTQ2h0aXhaUUNUalh6cGtsT3hHRVJjVl9odnRQVHVNOTBwUUdHSjBhcnBaZF9fUnRwakl1bjVnNndQZ0tERHhZRnp2d214VEswMDZQdWtmRGtGUm9mRDZ4eGVtZw?oc=5",
+        "source_date": "2026-12-04",
+        "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+        "fields": {},
+        "publisher": "Nuclear Engineering International"
+      },
+      "last_changed": "2027-01-02T10:55:01+00:00"
+    },
+    "news-altus|CBMijwFBVV95cUxPeTlMdmQ2YzZHYUl2M0ladWxZQ29SMllLNGxnU00xREZwSTRwd0FEYUREUjdZMUduLXUxV2I2X3RiWEFpVWZtTzdYRUtucW1SbWtoZGxQTkkwMlUzRnNBTmV4Y25tUTRLcm9jYkZ6RkNvbHQyb1BTZWpuYllLZ0V3NzRCTmpxd3A0dXM5OWY1NA": {
+      "fingerprint": "2efa1511cb85f9ae9a723db29bb137ea78ed48988f3769c60df44703d6c80404",
+      "record": {
+        "key": "CBMijwFBVV95cUxPeTlMdmQ2YzZHYUl2M0ladWxZQ29SMllLNGxnU00xREZwSTRwd0FEYUREUjdZMUduLXUxV2I2X3RiWEFpVWZtTzdYRUtucW1SbWtoZGxQTkkwMlUzRnNBTmV4Y25tUTRLcm9jYkZ6RkNvbHQyb1BTZWpuYllLZ0V3NzRCTmpxd3A0dXM5OWY1NA",
+        "title": "State briefs tribal leaders as questions surround proposed nuclear campus - KOCO",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeTlMdmQ2YzZHYUl2M0ladWxZQ29SMllLNGxnU00xREZwSTRwd0FEYUREUjdZMUduLXUxV2I2X3RiWEFpVWZtTzdYRUtucW1SbWtoZGxQTkkwMlUzRnNBTmV4Y25tUTRLcm9jYkZ6RkNvbHQyb1BTZWpuYllLZ0V3NzRCTmpxd3A0dXM5OWY1NA?oc=5",
+        "source_date": "2026-12-07",
+        "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+        "fields": {},
+        "publisher": "KOCO"
+      },
+      "last_changed": "2027-01-02T10:55:01+00:00"
     }
   },
   "events": [
@@ -14455,12 +14481,46 @@
       "detail": "News search result. Open the attributed publisher; report is not independently verified.",
       "fields": {},
       "publisher": "Oklahoma Farm Report"
+    },
+    {
+      "id": "2ee11cef6de5d9a1170b63ad",
+      "source_id": "news-oklahoma",
+      "source": "News search (Google News RSS)",
+      "category": "News leads",
+      "topic": "Oklahoma campus",
+      "observed_at": "2027-01-02T10:55:01+00:00",
+      "change_type": "Newly observed record",
+      "review": "Unreviewed source lead",
+      "snapshot_sha256": "0bf157f52a88c9e387f43f86d883875a9c4669477942fb554e2cb11f604e7352",
+      "title": "DOE selects three nuclear campus states - Nuclear Engineering International",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9icFJBZUpGcUwyc21kY0trOUFidE9hNWRlM2ZTQ2h0aXhaUUNUalh6cGtsT3hHRVJjVl9odnRQVHVNOTBwUUdHSjBhcnBaZF9fUnRwakl1bjVnNndQZ0tERHhZRnp2d214VEswMDZQdWtmRGtGUm9mRDZ4eGVtZw?oc=5",
+      "source_date": "2026-12-04",
+      "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+      "fields": {},
+      "publisher": "Nuclear Engineering International"
+    },
+    {
+      "id": "7f0c06c989c47cbe3d37bf83",
+      "source_id": "news-altus",
+      "source": "News search (Google News RSS)",
+      "category": "News leads",
+      "topic": "Altus / local energy",
+      "observed_at": "2027-01-02T10:55:01+00:00",
+      "change_type": "Newly observed record",
+      "review": "Unreviewed source lead",
+      "snapshot_sha256": "6d1e275f400f3e5780fd2029195a5f535976a1f2731b72a528ca1720b253288b",
+      "title": "State briefs tribal leaders as questions surround proposed nuclear campus - KOCO",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeTlMdmQ2YzZHYUl2M0ladWxZQ29SMllLNGxnU00xREZwSTRwd0FEYUREUjdZMUduLXUxV2I2X3RiWEFpVWZtTzdYRUtucW1SbWtoZGxQTkkwMlUzRnNBTmV4Y25tUTRLcm9jYkZ6RkNvbHQyb1BTZWpuYllLZ0V3NzRCTmpxd3A0dXM5OWY1NA?oc=5",
+      "source_date": "2026-12-07",
+      "detail": "News search result. Open the attributed publisher; report is not independently verified.",
+      "fields": {},
+      "publisher": "KOCO"
     }
   ],
   "sources": {
     "oklahoma-record": {
-      "last_attempt": "2027-01-02T03:32:59+00:00",
-      "last_success": "2027-01-02T03:32:59+00:00",
+      "last_attempt": "2027-01-02T10:54:59+00:00",
+      "last_success": "2027-01-02T10:54:59+00:00",
       "status": "OK",
       "count": 31,
       "new": 0,
@@ -14469,8 +14529,8 @@
       "error": ""
     },
     "oklahoma-mou": {
-      "last_attempt": "2027-01-01T08:32:34+00:00",
-      "last_success": "2027-01-01T08:32:34+00:00",
+      "last_attempt": "2027-01-02T10:54:59+00:00",
+      "last_success": "2027-01-02T10:54:59+00:00",
       "status": "OK",
       "count": 1,
       "new": 0,
@@ -14479,8 +14539,8 @@
       "error": ""
     },
     "oklahoma-proposal": {
-      "last_attempt": "2027-01-01T08:32:35+00:00",
-      "last_success": "2027-01-01T08:32:35+00:00",
+      "last_attempt": "2027-01-02T10:55:00+00:00",
+      "last_success": "2027-01-02T10:55:00+00:00",
       "status": "OK",
       "count": 1,
       "new": 0,
@@ -14489,53 +14549,53 @@
       "error": ""
     },
     "news-oklahoma": {
-      "last_attempt": "2027-01-02T03:32:59+00:00",
-      "last_success": "2027-01-02T03:32:59+00:00",
+      "last_attempt": "2027-01-02T10:55:01+00:00",
+      "last_success": "2027-01-02T10:55:01+00:00",
       "status": "OK",
-      "count": 31,
+      "count": 27,
       "new": 1,
       "changed": 0,
-      "snapshot_sha256": "f7cb5bef17ecec01a50686189902d5fc3386fe0fd772a78adc3bb1ddaa5962c7",
+      "snapshot_sha256": "0bf157f52a88c9e387f43f86d883875a9c4669477942fb554e2cb11f604e7352",
       "error": ""
     },
     "news-altus": {
-      "last_attempt": "2027-01-02T03:33:00+00:00",
-      "last_success": "2027-01-02T03:33:00+00:00",
+      "last_attempt": "2027-01-02T10:55:01+00:00",
+      "last_success": "2027-01-02T10:55:01+00:00",
       "status": "OK",
       "count": 10,
-      "new": 0,
+      "new": 1,
       "changed": 0,
-      "snapshot_sha256": "fc324d678d616cc80124fbcccdd6c327ed93dfa3721efc06f4e974d29593b75d",
+      "snapshot_sha256": "6d1e275f400f3e5780fd2029195a5f535976a1f2731b72a528ca1720b253288b",
       "error": ""
     },
     "news-projects": {
-      "last_attempt": "2027-01-02T03:33:00+00:00",
-      "last_success": "2027-01-02T03:33:00+00:00",
+      "last_attempt": "2027-01-02T10:55:01+00:00",
+      "last_success": "2027-01-02T10:55:01+00:00",
       "status": "OK",
-      "count": 27,
+      "count": 26,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "8733ae24fd931933c36b6b3b0e41f4479d90228f8146403d12600a541ec4b15d",
+      "snapshot_sha256": "5e557b0d4ae3b380fa48a582be411a6abc3d96aa41de5ac42fd10ee44746cb4b",
       "error": ""
     },
     "sec-oklo": {
-      "last_attempt": "2027-01-02T03:33:00+00:00",
+      "last_attempt": "2027-01-02T10:55:01+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-deep-isolation": {
-      "last_attempt": "2027-01-02T03:33:00+00:00",
+      "last_attempt": "2027-01-02T10:55:01+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "sec-nuscale": {
-      "last_attempt": "2027-01-02T03:33:00+00:00",
+      "last_attempt": "2027-01-02T10:55:01+00:00",
       "status": "Skipped",
       "error": "SEC_CONTACT not configured; provide a legitimate organization/contact email"
     },
     "award-altus": {
-      "last_attempt": "2027-01-02T03:33:00+00:00",
-      "last_success": "2027-01-02T03:33:00+00:00",
+      "last_attempt": "2027-01-02T10:55:01+00:00",
+      "last_success": "2027-01-02T10:55:01+00:00",
       "status": "OK",
       "count": 2,
       "new": 0,
@@ -14544,8 +14604,8 @@
       "error": ""
     },
     "award-oklo": {
-      "last_attempt": "2027-01-02T03:33:02+00:00",
-      "last_success": "2027-01-02T03:33:02+00:00",
+      "last_attempt": "2027-01-02T10:55:03+00:00",
+      "last_success": "2027-01-02T10:55:03+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
@@ -14554,8 +14614,8 @@
       "error": ""
     },
     "award-deep": {
-      "last_attempt": "2027-01-02T03:33:04+00:00",
-      "last_success": "2027-01-02T03:33:04+00:00",
+      "last_attempt": "2027-01-02T10:55:04+00:00",
+      "last_success": "2027-01-02T10:55:04+00:00",
       "status": "OK",
       "count": 0,
       "new": 0,
@@ -14564,8 +14624,8 @@
       "error": ""
     },
     "register-campus": {
-      "last_attempt": "2027-01-01T08:32:39+00:00",
-      "last_success": "2027-01-01T08:32:39+00:00",
+      "last_attempt": "2027-01-02T10:55:04+00:00",
+      "last_success": "2027-01-02T10:55:04+00:00",
       "status": "OK",
       "count": 25,
       "new": 0,
@@ -14574,8 +14634,8 @@
       "error": ""
     },
     "register-waste": {
-      "last_attempt": "2027-01-01T08:32:40+00:00",
-      "last_success": "2027-01-01T08:32:40+00:00",
+      "last_attempt": "2027-01-02T10:55:05+00:00",
+      "last_success": "2027-01-02T10:55:05+00:00",
       "status": "OK",
       "count": 25,
       "new": 0,
@@ -14584,18 +14644,18 @@
       "error": ""
     },
     "grants-nuclear": {
-      "last_attempt": "2027-01-01T08:32:41+00:00",
-      "last_success": "2027-01-01T08:32:41+00:00",
+      "last_attempt": "2027-01-02T10:55:06+00:00",
+      "last_success": "2027-01-02T10:55:06+00:00",
       "status": "OK",
       "count": 25,
       "new": 0,
       "changed": 0,
-      "snapshot_sha256": "ddf5cf56f51e4c66aa5c3ebbed1b1a74169b97714cbb0d253aa82e3fe1f2ff12",
+      "snapshot_sha256": "3849aed62342a1ebf74c8c5e0b23d9e8408f86cc54185f99fdbc666038b9cfa3",
       "error": ""
     },
     "epa-fansteel": {
-      "last_attempt": "2027-01-01T08:32:42+00:00",
-      "last_success": "2027-01-01T08:32:42+00:00",
+      "last_attempt": "2027-01-02T10:55:07+00:00",
+      "last_success": "2027-01-02T10:55:07+00:00",
       "status": "OK",
       "count": 9,
       "new": 0,
@@ -14614,5 +14674,5 @@
       "error": ""
     }
   },
-  "last_run": "2027-01-02T03:33:04+00:00"
+  "last_run": "2027-01-02T10:55:19+00:00"
 }
